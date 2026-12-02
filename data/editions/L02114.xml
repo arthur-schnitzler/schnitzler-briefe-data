@@ -154,12 +154,12 @@
             <correspAction type="redirected">
                <date evidence="conjecture" notBefore="1913-02-28" notAfter="1913-03-04">[28. 2. 1913
                   – 4. 3. 1913?]</date>
-               <placeName ref="#pmb36300">Kopenhagen</placeName>
+               <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb10992">Brandes, Georg</persName>
                <date when="1913-03-05" evidence="external">5. 3. 1913</date>
-               <placeName ref="#pmb1135">Grand Hotel Metropol</placeName>
+               <placeName ref="#pmb1135" evidence="external">Grand Hotel Metropol</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -174,6 +174,7 @@
          <change who="MAM" when="2018-08-02">Angelegt</change>
          <change when="2018-08-03" who="MAM">Index check</change>
          <change who="GHS" when="2019-08-16">facs aktualisiert, korrigiert, finalisiert</change>
+         <change who="SJ" when="2026-11-30">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -435,6 +436,16 @@
                <location type="located_in_place">
                   <placeName ref="pmb906">Taormina</placeName>
                   <geo>37,85358 15,28851</geo>
+               </location>
+            </place>
+            <place xml:id="pmb405596" ana="correspPlace">
+               <placeName>Strandboulevarden 27</placeName>
+               <location type="coords">
+                  <geo>55,700269 12,589297</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb36300">Kopenhagen</placeName>
+                  <geo>55,67594 12,56553</geo>
                </location>
             </place>
          </listPlace>

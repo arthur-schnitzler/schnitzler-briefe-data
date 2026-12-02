@@ -159,8 +159,9 @@
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb10992">Brandes, Georg</persName>
-               <date evidence="conjecture" notBefore="1915-12-09" notAfter="1915-12-13">[9. 12. 1915
+               <date evidence="conjecture" notBefore="1915-12-10" notAfter="1915-12-13">[10. 12. 1915
                   – 13. 12. 1915?]</date>
+               <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -177,6 +178,7 @@
          <change who="MAM" when="2018-08-01">Durchsicht mit Faksimile</change>
          <change when="2018-08-02" who="MAM">Index check</change>
          <change who="GHS" when="2019-08-16">facs aktualisiert, korrigiert, finalisiert</change>
+         <change who="SJ" when="2026-12-01">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -191,7 +193,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><seg type="letterhead"><pb facs="Georg_Brandes_arkiv_168"/><hi rend="pre-print">Dr. Arthur Schnitzler</hi><lb/><hi rend="pre-print"><rs ref="#pmb168815" type="place">Wien XVIII. Sternwartestrasse 71</rs></hi></seg><dateline rend="right"><date>9. 12. 1915</date></dateline><salute rend="center">Lieber und verehrter Freund.</salute></opener><p>Ihr Brief vom <date>4. d.</date> ist heute schon eingetroffen, was in dieser Zeit
+         <div type="writingSession" n="1"><opener><seg type="letterhead"><pb facs="Georg_Brandes_arkiv_168"/><hi rend="pre-print">Dr. Arthur Schnitzler</hi><lb/><hi rend="pre-print"><rs ref="#pmb168815" type="place">Wien XVIII. Sternwartestrasse 71</rs></hi></seg><dateline rend="right"><date>9. 12. 1915</date></dateline><salute rend="center">Lieber und verehrter Freund.</salute></opener><p>Ihr <anchor type="commentary" xml:id="K_L02222-3"/>Brief vom <date>4. d.</date><note type="commentary" corresp="K_L02222-3"><ref type="schnitzler-briefe" target="L02221"/>.</note> ist heute schon eingetroffen, was in dieser Zeit
                eine recht geschwinde Reise ist. Ich beeile mich Ihnen den Empfang zu bestätigen und
                Ihnen herzlichst zu danken. Es betrübt mich, dass Sie von Ihrem alten Leiden wieder
                heimgesucht sind, das aber doch wie es scheint, immer milder auftritt, und immer
@@ -661,6 +663,16 @@
                <location type="located_in_place">
                   <placeName ref="pmb41240">Österreich</placeName>
                   <geo>47,33333 13,33333</geo>
+               </location>
+            </place>
+            <place xml:id="pmb405596" ana="correspPlace">
+               <placeName>Strandboulevarden 27</placeName>
+               <location type="coords">
+                  <geo>55,700269 12,589297</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb36300">Kopenhagen</placeName>
+                  <geo>55,67594 12,56553</geo>
                </location>
             </place>
          </listPlace>

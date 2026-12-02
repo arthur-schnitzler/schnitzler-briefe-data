@@ -130,13 +130,12 @@
             <correspAction type="sent">
                <persName ref="#pmb10992">Brandes, Georg</persName>
                <date when="1914-08-23" n="01">23. 8. 1914</date>
-               <placeName ref="#pmb405596">Strandboulevarden 27</placeName>
+               <placeName ref="#pmb405596" evidence="conjecture">Strandboulevarden 27</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
-               <date evidence="conjecture" notBefore="1914-08-24" notAfter="1914-08-28">[24. 8. 1914
-                  – 28. 8. 1914?]</date>
-               <placeName evidence="conjecture" ref="#pmb213">Bad Ischl</placeName>
+               <date evidence="external" when="1914-09-10">10. 9. 1914</date>
+               <placeName ref="#pmb168815" evidence="external">Sternwartestraße 71</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -152,6 +151,7 @@
          <change who="MAM" when="2018-08-14">Durchsicht</change>
          <change when="2018-08-15" who="MAM">Index check</change>
          <change who="GHS" when="2019-07-26">facs aktualisiert, korrigiert, finalisiert</change>
+         <change who="SJ" when="2026-12-01">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -160,7 +160,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00017-A-00001-000-00077"/><rs ref="#pmb36300" type="place">Kopenhagen</rs><lb/><date>23 August 14</date></dateline><salute>Verehrter und lieber Freund</salute></opener><p>Erst jetzt erhalte ich Ihren <rs ref="#pmb43435" type="place">Schweiz</rs>erbrief vom
+         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00017-A-00001-000-00077"/><rs ref="#pmb36300" type="place">Kopenhagen</rs><lb/><date>23 August 14</date></dateline><salute>Verehrter und lieber Freund</salute></opener><p>Erst jetzt erhalte ich Ihren <anchor type="commentary" xml:id="K_L02195-1"/><rs ref="#pmb43435" type="place">Schweiz</rs>erbrief<note type="commentary" corresp="K_L02195-1"><ref type="schnitzler-briefe" target="L02190"/>.</note> vom
                   <date>3 August</date>. Er war 20 Tage unterwegs.</p><p>Ich brauche kaum zu sagen, wie gerne ich etwas für Sie thun möchte. Sie wissen, wie
                lieb ich Sie habe und wie sehr ich Sie schätze.</p><p>Leider bin ich nicht der rechte Mann. Ich bin in der <rs ref="#pmb29530" type="org">schwedischen Akademie</rs> ganz unbeliebt.</p><p><hi n="1" rend="underline">Erstens</hi>: Ich glaube nicht, dass der
                   <rs type="person" ref="#pmb27748" subtype="implied">Schwede</rs> der Ihnen von <rs ref="#pmb41240" type="place"><hi n="1" rend="underline">Oesterreich</hi></rs> sprach, wirklich etwas <hi n="1" rend="underline">wusste</hi>. Jedes Jahr
@@ -626,16 +626,22 @@
                   <geo>48,20769 16,37049</geo>
                </location>
             </place>
-            <place xml:id="pmb213" ana="correspPlace">
-               <placeName>Bad Ischl</placeName>
-               <placeName type="legacy-name-merge">Bad Ischl</placeName>
-               <placeName type="legacy-name-merge">Ischl</placeName>
+            <place xml:id="pmb168815" ana="correspPlace">
+               <placeName>Sternwartestraße 71</placeName>
                <location type="coords">
-                  <geo>47,71109 13,61893</geo>
+                  <geo>48,23188 16,33716</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb429">Salzkammergut</placeName>
-                  <geo>47,75 13,5</geo>
+                  <placeName ref="pmb68">XVIII., Währing</placeName>
+                  <geo>48,23333 16,31667</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb533">Währinger Cottage</placeName>
+                  <geo>48,233056 16,341944</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb150">Sternwartestraße</placeName>
+                  <geo>48,23099349198 16,340117830625</geo>
                </location>
             </place>
             <place xml:id="pmb405596" ana="correspPlace">

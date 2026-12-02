@@ -126,12 +126,12 @@
             <correspAction type="sent">
                <persName ref="#pmb10992">Brandes, Georg</persName>
                <date when="1912-11-20" n="02">20. 11. 1912</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb446" evidence="conjecture">Hotel Continental [Wien]</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1912-11-20" notAfter="1912-11-22">[20. 11. 1912 – 24. 11. 1912?]</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_10992">Brandes, Georg</ref>
@@ -147,6 +147,7 @@
          <change who="MAM" when="2018-08-14">Durchsicht</change>
          <change who="MAM" when="2018-09-14">Index check</change>
          <change who="MAM" when="2020-04-21">Durchsicht mit Abschrift</change>
+         <change who="SJ" when="2026-11-30">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -253,6 +254,16 @@
                <location type="located_in_place">
                   <placeName ref="pmb150">Sternwartestraße</placeName>
                   <geo>48,23099349198 16,340117830625</geo>
+               </location>
+            </place>
+            <place xml:id="pmb446" ana="correspPlace">
+               <placeName>Hotel Continental [Wien]</placeName>
+               <location type="coords">
+                  <geo>48,2129 16,37971</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb52">II., Leopoldstadt</placeName>
+                  <geo>48,21667 16,4</geo>
                </location>
             </place>
          </listPlace>

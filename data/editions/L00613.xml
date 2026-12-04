@@ -136,7 +136,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><p><pb facs="MS-SCHNITZLER-B-0008-B-00001-000-00193"/><rs ref="#pmb168" type="place">b</rs><space unit="chars" quantity="1"/>de<space unit="chars" quantity="1"/><rs ref="#pmb365226" type="place">wien 111</rs>.–529 <time>16 6</time><space unit="chars" quantity="1"/><date>30</date>–</p><p>den schoensten <rs type="work" ref="#pmb29899" subtype="implied">erfolg</rs> und
+         <div type="writingSession" n="1"><p><pb facs="MS-SCHNITZLER-B-0008-B-00001-000-00193"/><rs ref="#pmb168" type="place">b</rs><space unit="chars" quantity="1"/>de<space unit="chars" quantity="1"/><rs ref="#pmb365226" type="place">wien 111</rs>.–529 <time>16 6</time><space unit="chars" quantity="1"/><date>30</date>–</p><p>den schoensten <rs type="event" subtype="implied" ref="#pmb35152"><rs type="work" ref="#pmb29899" subtype="implied">erfolg</rs></rs> und
                herzliche gruesse von dem halbwahren aus <rs ref="#pmb34034" type="place">upsala</rs>
                +</p></div>
       </body>
@@ -172,7 +172,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -181,7 +181,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -189,17 +189,13 @@
                      </location>
                   </settlement>
                </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb29899" ana="implied">
-               <title type="main">Freiwild. Schauspiel in 3 Akten</title>
+               <title>Freiwild. Schauspiel in 3 Akten</title>
                <title type="legacy-name-merge">Freiwild</title>
-               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
             </bibl>
          </listBibl>
          <listPlace>
@@ -216,20 +212,6 @@
                <location type="located_in_place">
                   <placeName ref="pmb151">Deutschland</placeName>
                   <geo>51,5 10,5</geo>
-               </location>
-            </place>
-            <place xml:id="pmb34034">
-               <placeName>Uppsala</placeName>
-               <placeName type="alternative-name">Uppsala</placeName>
-               <placeName type="legacy-name-merge">Uppsala</placeName>
-               <placeName type="alternative-name">Uppsala</placeName>
-               <placeName type="legacy-name-merge">Uppsala</placeName>
-               <location type="coords">
-                  <geo>59,86845 17,63446</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb44335">Schweden</placeName>
-                  <geo>62,0 15,0</geo>
                </location>
             </place>
             <place xml:id="pmb365226">
@@ -250,7 +232,30 @@
                   <geo>48,231941 16,335645</geo>
                </location>
             </place>
+            <place xml:id="pmb34034">
+               <placeName>Uppsala</placeName>
+               <location type="coords">
+                  <geo>59,86845 17,63446</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb44335">Schweden</placeName>
+                  <geo>62,0 15,0</geo>
+               </location>
+            </place>
          </listPlace>
+         <listEvent>
+            <event xml:id="pmb35152" ana="implied">
+               <eventName n="Theateruraufführung">Uraufführung von Freiwild, 3.11.1896</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb3">Deutsches Theater Berlin</placeName>
+                     <location>
+                        <geo>52,524444 13,382222</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

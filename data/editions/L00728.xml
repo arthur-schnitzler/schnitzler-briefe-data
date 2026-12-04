@@ -135,13 +135,13 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1897-10-03" n="01">3. 10. [1897]</date>
-               <placeName ref="#pmb75">Hinterbrühl</placeName>
+               <placeName ref="#pmb630774" evidence="conjecture">Gießhüblerstraße 2</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1897-10-04" notAfter="1897-10-08">[4. 10. 1897
                   – 8. 10. 1897?]</date>
-               <placeName ref="#pmb168934">Frankgasse 1</placeName>
+               <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -157,6 +157,7 @@
          <change who="MAM" when="2019-07-11">Index check</change>
          <change who="GHS" when="2019-11-04">finalisiert</change>
          <change who="MAM" when="2020-06-10">Durchsicht</change>
+         <change who="MAM" when="2026-12-03">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -165,10 +166,10 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00211"/><rs ref="#pmb75" type="place">Hinterbrühl</rs><space unit="chars" quantity="1"/><date>3<hi rend="superscript">ten</hi> X<hi rend="superscript">ten</hi></date>.</dateline><salute>mein lieber Arthur</salute></opener><p>Ihr Ge<c rendition="#langesS">s</c>icht i<c rendition="#langesS">s</c>t mir <anchor type="commentary" xml:id="K_L00728-1"/>neulich<note type="commentary" corresp="K_L00728-1">Am <ref type="schnitzler-tagebuch" subtype="date-only" target="1897-09-26"/>, <ref type="schnitzler-tagebuch" subtype="date-only" target="1897-09-28"/> und
-               <ref type="schnitzler-tagebuch" subtype="date-only" target="1897-09-30"/> hatte <rs type="person" ref="#pmb2121">Schnitzler</rs> das Gastspiel von <rs type="person" ref="#pmb3787">Ermete
+         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00211"/><rs ref="#pmb75" type="place">Hinterbrühl</rs><space unit="chars" quantity="1"/><date>3<hi rend="superscript">ten</hi> X<hi rend="superscript">ten</hi></date>.</dateline><salute>mein lieber Arthur</salute></opener><p>Ihr Ge<c rendition="#langesS">s</c>icht i<c rendition="#langesS">s</c>t mir <anchor type="commentary" xml:id="K_L00728-1"/>neulich<note type="commentary" corresp="K_L00728-1">Am <ref type="schnitzler-kultur" subtype="date-only" target="pmb45821"/>, <ref type="schnitzler-kultur" subtype="date-only" target="pmb45838"/> und
+               <ref type="schnitzler-kultur" subtype="date-only" target="pmb45832"/> hatte <rs type="person" ref="#pmb2121">Schnitzler</rs> das Gastspiel von <rs type="person" ref="#pmb3787">Ermete
                      Zacconi</rs> im <rs type="place" ref="#pmb118">Carl-Theater</rs> besucht. <rs type="person" ref="#pmb11740">Hofmannsthal</rs> hielt sich am Land auf, konnte
-                  aber in die Stadt reisen und war nachweislich in der Vorstellung des <rs type="work" ref="#pmb31623">König Lear</rs> am letzten der genannten Tage
+               aber in die Stadt reisen und war nachweislich in der <rs type="event" subtype="implied" ref="#pmb45832">Vorstellung</rs> von <rs type="work" ref="#pmb200366">Re Lear</rs> am letzten der genannten Tage
                   (Brief an die <rs type="person" subtype="implied" ref="#pmb11737 #pmb18404">Eltern</rs>).</note><space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chon von der Loge aus<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ehr ern<c rendition="#langesS">s</c>t und traurig er<c rendition="#langesS">s</c>chienen,
                ich bin dann zu <rs ref="#pmb10863" type="person">Richard</rs> gegangen, er hat mir
                alles <anchor type="commentary" xml:id="K_L00728-2"/>erzählt<note type="commentary" corresp="K_L00728-2"><rs ref="#pmb2378" type="person">Marie Reinhard</rs> und er betrauerten das
@@ -182,30 +183,6 @@
       </body>
       <back>
          <listPerson>
-            <person xml:id="pmb10863">
-               <persName>
-                  <forename>Richard</forename>
-                  <surname>Beer-Hofmann</surname>
-               </persName>
-               <birth>
-                  <date when="1866-07-11">1866-07-11</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1945-09-26">1945-09-26</date>
-                  <settlement ref="pmb44053">
-                     <placeName type="pref">New York City</placeName>
-                     <location>
-                        <geo>40,71427 -74,00597</geo>
-                     </location>
-                  </settlement>
-               </death>
-            </person>
             <person xml:id="pmb11740">
                <persName>
                   <forename>Hugo von</forename>
@@ -236,7 +213,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -245,7 +222,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -253,10 +230,54 @@
                      </location>
                   </settlement>
                </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
+            </person>
+            <person xml:id="pmb10863">
+               <persName>
+                  <forename>Richard</forename>
+                  <surname>Beer-Hofmann</surname>
+               </persName>
+               <birth>
+                  <date when="1866-07-11">1866-07-11</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1945-09-26">1945-09-26</date>
+                  <settlement ref="pmb44053">
+                     <placeName type="pref">New York City</placeName>
+                     <location>
+                        <geo>40,71427 -74,00597</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb3787" ana="comment">
+               <persName>
+                  <forename>Ermete</forename>
+                  <surname>Zacconi</surname>
+               </persName>
+               <birth>
+                  <date when="1857-09-14">1857-09-14</date>
+                  <settlement ref="pmb60034">
+                     <placeName type="pref">Montecchio Emilia</placeName>
+                     <location>
+                        <geo>44,69937 10,45211</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1948-10-14">1948-10-14</date>
+                  <settlement ref="pmb1174">
+                     <placeName type="pref">Viareggio</placeName>
+                     <location>
+                        <geo>43,866667 10,233333</geo>
+                     </location>
+                  </settlement>
+               </death>
             </person>
             <person xml:id="pmb11737" ana="comment">
                <persName>
@@ -330,30 +351,6 @@
                   </settlement>
                </death>
             </person>
-            <person xml:id="pmb3787" ana="comment">
-               <persName>
-                  <forename>Ermete</forename>
-                  <surname>Zacconi</surname>
-               </persName>
-               <birth>
-                  <date when="1857-09-14">1857-09-14</date>
-                  <settlement ref="pmb60034">
-                     <placeName type="pref">Montecchio Emilia</placeName>
-                     <location>
-                        <geo>44,69937 10,45211</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1948-10-14">1948-10-14</date>
-                  <settlement ref="pmb1174">
-                     <placeName type="pref">Viareggio</placeName>
-                     <location>
-                        <geo>43,866667 10,233333</geo>
-                     </location>
-                  </settlement>
-               </death>
-            </person>
             <person xml:id="pmb42794" ana="comment">
                <persName>
                   <surname>?? [Totgeborener Sohn von Arthur Schnitzler und Marie Reinhard]</surname>
@@ -377,40 +374,40 @@
                   </settlement>
                </death>
             </person>
+            <person xml:id="pmb2412" ana="comment">
+               <persName>
+                  <forename>William</forename>
+                  <surname>Shakespeare</surname>
+               </persName>
+               <birth>
+                  <date when="1564-04-23">23.4.1564?</date>
+                  <settlement ref="pmb49870">
+                     <placeName type="pref">Stratford-upon-Avon</placeName>
+                     <location>
+                        <geo>52,19166 -1,70734</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1616-05-03">1616-05-03</date>
+                  <settlement ref="pmb49870">
+                     <placeName type="pref">Stratford-upon-Avon</placeName>
+                     <location>
+                        <geo>52,19166 -1,70734</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
          </listPerson>
          <listBibl>
-            <bibl xml:id="pmb31623" ana="comment">
-               <title type="main">König Lear. Trauerspiel in fünf Aufzügen</title>
-               <title type="legacy-name-merge">König Lear</title>
-               <author role="hat-geschaffen" ref="pmb2412">Shakespeare, William</author>
+            <bibl xml:id="pmb200366" ana="comment">
+               <title>Re Lear</title>
+               <author ref="pmb2412" role="hat-geschaffen">Shakespeare, William</author>
             </bibl>
          </listBibl>
          <listPlace>
-            <place xml:id="pmb50">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <location type="coords">
-                  <geo>48,208333 16,373056</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
-               </location>
-            </place>
             <place xml:id="pmb75">
                <placeName>Hinterbrühl</placeName>
-               <placeName type="legacy-name-merge">Hinterbrühl</placeName>
                <location type="coords">
                   <geo>48,08611 16,24809</geo>
                </location>
@@ -423,6 +420,28 @@
                   <geo>48,08509 16,24801</geo>
                </location>
             </place>
+            <place xml:id="pmb50">
+               <placeName>Wien</placeName>
+               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
+               <placeName type="alternative-name">Bécs</placeName>
+               <placeName type="alternative-name">Land Wien</placeName>
+               <placeName type="alternative-name">Vídeň</placeName>
+               <placeName type="alternative-name">Wenia</placeName>
+               <placeName type="alternative-name">Beč</placeName>
+               <placeName type="ort_fruherer-name">Vindobona</placeName>
+               <placeName type="alternative-name">Vienna</placeName>
+               <location type="coords">
+                  <geo>48,208333 16,373056</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235218">Windmühlhöhe</placeName>
+                  <geo>48,24077 16,32092</geo>
+               </location>
+            </place>
             <place xml:id="pmb118" ana="comment">
                <placeName>Carl-Theater</placeName>
                <location type="coords">
@@ -431,6 +450,20 @@
                <location type="located_in_place">
                   <placeName ref="pmb52">II., Leopoldstadt</placeName>
                   <geo>48,21667 16,4</geo>
+               </location>
+            </place>
+            <place xml:id="pmb630774" ana="correspPlace">
+               <placeName>Gießhüblerstraße 2</placeName>
+               <location type="coords">
+                  <geo>48,088757 16,254286</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb34104">Gießhüblerstraße</placeName>
+                  <geo>48,091236 16,250761</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb75">Hinterbrühl</placeName>
+                  <geo>48,08611 16,24809</geo>
                </location>
             </place>
             <place xml:id="pmb168934" ana="correspPlace">
@@ -448,6 +481,19 @@
                </location>
             </place>
          </listPlace>
+         <listEvent>
+            <event xml:id="pmb45832" ana="comment">
+               <eventName n="Theateraufführung">Aufführung von Re Lear, 30.9.1897</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb118">Carl-Theater</placeName>
+                     <location>
+                        <geo>48,215 16,384444</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

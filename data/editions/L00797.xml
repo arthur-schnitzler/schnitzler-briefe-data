@@ -127,13 +127,13 @@
             <correspAction type="sent">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date when="1898-05-29" n="01">[29. 5. 1898?]</date>
-               <placeName ref="#pmb168934">Frankgasse 1</placeName>
+               <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date evidence="conjecture" notBefore="1898-05-29" notAfter="1898-05-31">[29. 5. 1898
                   – 2. 6. 1898?]</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb192623" evidence="conjecture">Salesianergasse 12</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -149,6 +149,7 @@
          <change who="MAM" when="2019-03-13">Durchsicht</change>
          <change who="MAM" when="2019-07-10">Index check</change>
          <change who="GHS" when="2019-10-16">finalisiert</change>
+         <change who="MAM" when="2026-12-04">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -157,7 +158,9 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><p><pb facs="Hs-30885,48_001"/><salute>Lieber Hugo,</salute> ich höre eben, wir haben eine Loge zu <anchor type="commentary" xml:id="K_L00797-1"/><rs ref="#pmb34251" type="work"><hi rend="latintype"><hi rend="underline" n="1">Norma</hi></hi></rs><note type="commentary" corresp="K_L00797-1">Der einzige belegbare Besuch <rs ref="#pmb2121" type="person">Schnitzlers</rs> in <rs ref="#pmb34251" type="work">Norma</rs> fand am <date>29. 5. 1898</date> statt (<bibl><publisher>Cambridge University Library</publisher>, A 179</bibl>). Für den selben Abend vermerkt das <rs type="work" ref="#pmb33243">Tagebuch</rs> ein Abendessen
+         <div type="writingSession" n="1"><p><pb facs="Hs-30885,48_001"/><salute>Lieber Hugo,</salute> ich höre eben, wir haben eine <anchor type="commentary" xml:id="K_L00797-1"/><rs type="event" subtype="implied" ref="#pmb209019">Loge zu 
+               <rs ref="#pmb34251" type="work"><hi rend="latintype"><hi rend="underline" n="1">Norma</hi></hi></rs></rs><note type="commentary" corresp="K_L00797-1">Der einzige belegbare Besuch <rs ref="#pmb2121" type="person">Schnitzlers</rs> in <rs ref="#pmb630758" type="work">Norma</rs> fand am <ref type="schnitzler-kultur" subtype="date-only" target="pmb209019"/>,
+                  <ref type="schnitzler-kultur" target="pmb209019" subtype="cf"/>. Für den selben Abend vermerkt das <rs type="work" ref="#pmb33243">Tagebuch</rs> ein Abendessen
                   mit <rs ref="#pmb11740" type="person">Hofmannsthal</rs>.</note> (<rs ref="#pmb28827" type="person"><hi rend="latintype">Lehmann</hi></rs>); bitte kommen Sie vielleicht<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>tatt ins <rs ref="#pmb1106" type="place">Re<c rendition="#langesS">s</c>idenzhotel</rs> um <time>½ 9</time> oder wann Sie wollen in die Loge
                (2. Stock, <del rend="strikethrough">links, 9</del> rechts, 9). – Wenn Sie keine <pb facs="Hs-30885,48_002"/>Lu<c rendition="#langesS">s</c>t haben (was mir leid thäte), so kommen Sie ins <rs ref="#pmb1106" type="place">Re<c rendition="#langesS">s</c>idenzhotel</rs>, aber etwas<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>päter.</p><closer>Herzlichen Gru<c rendition="#langesS">s</c>s<lb/>Ihr <signed>Arthur</signed></closer></div>
       </body>

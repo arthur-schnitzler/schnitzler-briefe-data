@@ -82,7 +82,7 @@
                               <extent>
                                  <measure unit="blatt" quantity="1"/>
                                  <measure unit="seite" quantity="2"/>
-                                 <measure unit="zeichenanzahl" quantity="221"/>
+                                 <measure unit="zeichenanzahl" quantity="219"/>
                               </extent>
                            </supportDesc>
                         </objectDesc>
@@ -135,12 +135,12 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1898-11-30" n="02">[30. 11. 1898]</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb192623" evidence="conjecture">Salesianergasse 12</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1898-11-30" notAfter="1898-12-02">[30. 11. 1898 – 4. 12. 1898?]</date>
-               <placeName ref="#pmb168934">Frankgasse 1</placeName>
+               <placeName ref="#pmb168934" evidence="internal">Frankgasse 1</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -157,6 +157,7 @@
          <change who="GHS" when="2019-05-15">Korrektur gelesen, facs aktualisiert</change>
          <change who="MAM" when="2019-07-15">Index check</change>
          <change who="GHS" when="2019-11-22">finalisiert</change>
+         <change who="MAM" when="2026-12-06">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -166,8 +167,8 @@
    <text>
       <body>
          <div type="address"><address><addrLine><pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00284"/><hi rend="latintype">Herrn D<hi rend="superscript">r</hi> Arthur Schnitzler</hi></addrLine><addrLine><rs ref="#pmb168934" type="place"><hi rend="latintype">Frankgasse</hi> 1</rs></addrLine></address></div>
-         <div type="writingSession" n="1"><opener><salute><pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00283"/>lieber Arthur</salute></opener><p>an der <anchor type="commentary" xml:id="K_L00862-1"/>Ca<c rendition="#langesS">s</c><c rendition="#langesS">s</c>a<note type="commentary" corresp="K_L00862-1">Am Abend fand die <rs type="event" ref="#pmb35382">Uraufführung von <rs ref="#pmb30219" type="work">Das Vermächtnis</rs></rs> statt. <ref type="schnitzler-tagebuch" target="1898-11-30" subtype="Cf"/>.</note> beko<c rendition="#gemination-m">mm</c>en
-               die Leute die Auskunft, da<c rendition="#langesS">s</c>s die Sitze und Logen durch Sie direct zu beziehen<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ind,
+         <div type="writingSession" n="1"><opener><salute><pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00283"/>lieber Arthur</salute></opener><p>an der <anchor type="commentary" xml:id="K_L00862-1"/><rs type="event" subtype="implied" ref="#pmb35385">Ca<c rendition="#langesS">s</c><c rendition="#langesS">s</c>a</rs><note type="commentary" corresp="K_L00862-1">Am Abend fand die <rs type="event" ref="#pmb35385">Premiere von <rs ref="#pmb30219" type="work">Das Vermächtnis</rs></rs> statt, <ref type="schnitzler-kultur" target="pmb35385" subtype="cf"/>.</note> beko<c rendition="#gemination-m">mm</c>en
+               die Leute die <anchor type="commentary" xml:id="K_L00862-2"/>Auskunft, da<c rendition="#langesS">s</c>s die Sitze und Logen durch Sie direct zu beziehen<note type="commentary" corresp="K_L00862-2"><ref type="schnitzler-tagebuch" subtype="Cf" target="1898-11-30"/>.</note><space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ind,
                al<c rendition="#langesS">s</c>o was<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>oll machen!</p><closer><signed>Hugo</signed></closer><postscript><p>Es handelt<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ich um die Loge »<rs ref="#pmb34331" type="person">Franken<c rendition="#langesS">s</c>tein</rs>.«</p></postscript></div>
       </body>
       <back>
@@ -202,7 +203,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -211,7 +212,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -219,10 +220,6 @@
                      </location>
                   </settlement>
                </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb34331">
                <persName>
@@ -232,8 +229,8 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb30219" ana="comment">
-               <title type="main">Das Vermächtnis. Schauspiel in drei Akten</title>
-               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
+               <title>Das Vermächtnis. Schauspiel in drei Akten</title>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
             </bibl>
          </listBibl>
          <listPlace>
@@ -251,37 +248,29 @@
                   <geo>48,215516628628 16,356475515829</geo>
                </location>
             </place>
-            <place xml:id="pmb50" ana="correspPlace">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
+            <place xml:id="pmb192623" ana="correspPlace">
+               <placeName>Salesianergasse 12</placeName>
                <location type="coords">
-                  <geo>48,208333 16,373056</geo>
+                  <geo>48,198484 16,380905</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
+                  <placeName ref="pmb76">Salesianergasse</placeName>
+                  <geo>48,199226239476 16,380633449365</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb53">III., Landstraße</placeName>
+                  <geo>48,19811 16,39482</geo>
                </location>
             </place>
          </listPlace>
          <listEvent>
-            <event xml:id="pmb35382" ana="comment">
-               <eventName n="Theateruraufführung">Uraufführung von Das Vermächtnis, 8.10.1898</eventName>
+            <event xml:id="pmb35385" ana="implied">
+               <eventName n="Theaterpremiere">Premiere von Das Vermächtnis, 30.11.1898</eventName>
                <listPlace>
                   <place>
-                     <placeName role="veranstaltet in" ref="pmb3">Deutsches Theater Berlin</placeName>
+                     <placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName>
                      <location>
-                        <geo>52,524444 13,382222</geo>
+                        <geo>48,210333 16,361139</geo>
                      </location>
                   </place>
                </listPlace>

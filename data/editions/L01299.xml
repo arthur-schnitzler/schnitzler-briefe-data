@@ -180,7 +180,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="Arthur-Schnitzler_an_Hermann-Bahr_00076"/><date>24. <damage agent="hole"><supplied>6</supplied></damage>. 903.</date></dateline><salute>lieber Hermann,</salute></opener><p>Herr Dr <rs ref="#pmb2199" type="person"><hi rend="latintype">Stephan Epstein</hi></rs> (der mit Hrn <rs ref="#pmb2206" type="person">Lutz</rs> zu<c rendition="#langesS">s</c>ammen <rs ref="#pmb29843" type="work">Kakadu</rs> ins <rs subtype="implied" ref="#pmb58367" type="work">franzö<c rendition="#langesS">s</c>i<c rendition="#langesS">s</c>che über<c rendition="#langesS">s</c>etzt</rs> hat (für <hi rend="latintype"><rs ref="#pmb2211" type="person">Antoine</rs></hi>)) <hi rend="latintype"><rs ref="#pmb450" type="place">Paris, 78 rue de l’Assomption</rs></hi>, bittet mich dich zu fragen, ob du<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ein Er<c rendition="#langesS">s</c>uchen betreffs Über<c rendition="#langesS">s</c>etzungsrechten
+         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="Arthur-Schnitzler_an_Hermann-Bahr_00076"/><date>24. <damage agent="hole"><supplied>6</supplied></damage>. 903.</date></dateline><salute>lieber Hermann,</salute></opener><p>Herr Dr <rs ref="#pmb2199" type="person"><hi rend="latintype">Stephan Epstein</hi></rs> (der mit Hrn <rs ref="#pmb2206" type="person">Lutz</rs> zu<c rendition="#langesS">s</c>ammen <rs ref="#pmb29843" type="work">Kakadu</rs> ins <rs subtype="implied" ref="#pmb58367" type="work">franzö<c rendition="#langesS">s</c>i<c rendition="#langesS">s</c>che über<c rendition="#langesS">s</c>etzt</rs> hat (für <hi rend="latintype"><rs ref="#pmb2211" type="person">Antoine</rs></hi>)) <hi rend="latintype"><rs ref="#pmb649069" type="place">Paris, 78 rue de l’Assomption</rs></hi>, bittet mich dich zu fragen, ob du<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ein Er<c rendition="#langesS">s</c>uchen betreffs Über<c rendition="#langesS">s</c>etzungsrechten
                des <hi rend="latintype"><rs ref="#pmb29887" type="work">Apostel</rs></hi> ins franz. <pb facs="Arthur-Schnitzler_an_Hermann-Bahr_00075"/><anchor type="commentary" xml:id="K_L01299-1"/>erhalten ha<c rendition="#langesS">s</c>t<note type="commentary" corresp="K_L01299-1">nicht überliefert</note>. Vielleicht bi<c rendition="#langesS">s</c>t
                du<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>o freundlich ihm direct zu antworten? –</p><p>– Mein <rs type="person" ref="#pmb12698" subtype="implied">Bruder</rs> nennt mir als
                einen <add place="above">Arzt, der</add> in <add place="above">der</add> neulich von
@@ -191,6 +191,30 @@
       </body>
       <back>
          <listPerson>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
             <person xml:id="pmb10815">
                <persName>
                   <forename>Hermann</forename>
@@ -214,34 +238,6 @@
                      </location>
                   </settlement>
                </death>
-            </person>
-            <person xml:id="pmb2121">
-               <persName>
-                  <surname>Schnitzler</surname>
-                  <forename>Arthur</forename>
-               </persName>
-               <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb2199">
                <persName>
@@ -366,38 +362,42 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb29843">
-               <title type="main">Der grüne Kakadu. Groteske in einem Akt</title>
+               <title>Der grüne Kakadu. Groteske in einem Akt</title>
                <title type="werk_bibliografische-angabe">Neue Deutsche Rundschau, Jg. 10, H. 3, März 1899, S. 282–308.</title>
                <title type="legacy-name-merge">Der grüne Kakadu</title>
                <title type="legacy-name-merge">Der grüne Kakadu</title>
-               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
             </bibl>
             <bibl xml:id="pmb29887">
-               <title type="main">Der Apostel. Schauspiel in drei Aufzügen</title>
+               <title>Der Apostel. Schauspiel in drei Aufzügen</title>
                <title type="legacy-name-merge">Der Apostel. Schauspiel in drei Aufzügen</title>
                <title type="legacy-name-merge">Der Apostel</title>
-               <author role="hat-geschaffen" ref="pmb10815">Bahr, Hermann</author>
+               <author ref="pmb10815" role="hat-geschaffen">Bahr, Hermann</author>
             </bibl>
             <bibl xml:id="pmb29983" ana="comment">
-               <title type="main">Der Meister. Komödie in drei Akten</title>
+               <title>Der Meister. Komödie in drei Akten</title>
                <title type="legacy-name-merge">Der Meister. Komödie in drei Akten</title>
                <title type="legacy-name-merge">Der Meister</title>
                <title type="legacy-name-merge">Der Meister</title>
-               <author role="hat-geschaffen" ref="pmb10815">Bahr, Hermann</author>
+               <author ref="pmb10815" role="hat-geschaffen">Bahr, Hermann</author>
             </bibl>
             <bibl xml:id="pmb58367" ana="implied">
-               <title type="main">Au Perroquet Vert</title>
+               <title>Au Perroquet Vert</title>
                <title type="namensvariante">Der grüne Kakadu</title>
-               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
-               <author role="hat-ubersetzt" ref="pmb2199">Epstein, Stephan</author>
-               <author role="hat-ubersetzt" ref="pmb2206">Lutz, Émile</author>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
+               <author ref="pmb2199" role="hat-ubersetzt">Epstein, Stephan</author>
+               <author ref="pmb2206" role="hat-ubersetzt">Lutz, Émile</author>
             </bibl>
          </listBibl>
          <listPlace>
-            <place xml:id="pmb450">
-               <placeName>rue de l’Assomption</placeName>
+            <place xml:id="pmb649069">
+               <placeName>78, rue de l’Assomption</placeName>
                <location type="coords">
-                  <geo>48,85359 2,27318</geo>
+                  <geo>48,85526 2,267784</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb47026">16. arrondissement [Paris]</placeName>
+                  <geo>48,8637 2,2769</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb182">Paris</placeName>

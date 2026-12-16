@@ -113,11 +113,11 @@
             <correspAction type="sent">
                <persName ref="#pmb11485">Goldmann, Paul</persName>
                <date when="1908-08-17" n="01">17. 8. 1908</date>
-               <placeName ref="#pmb772">Marienbad</placeName>
+               <placeName ref="#pmb772">Mariánské Lázně</placeName>
             </correspAction>
             <correspAction type="transmitted">
                <date when="1908-08-17">17. 8. 1908</date>
-               <placeName ref="#pmb772">Marienbad</placeName>
+               <placeName ref="#pmb772">Mariánské Lázně</placeName>
             </correspAction>
             <correspAction type="in_transit">
                <date evidence="conjecture" notBefore="1908-08-18" notAfter="1908-08-22">[18. 8. 1908
@@ -194,7 +194,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -203,7 +203,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -211,10 +211,6 @@
                      </location>
                   </settlement>
                </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb17164" ana="implied">
                <persName>
@@ -266,19 +262,38 @@
             </person>
          </listPerson>
          <listPlace>
-            <place xml:id="pmb168">
-               <placeName>Berlin</placeName>
-               <placeName type="alternative-name">Hauptstadt Berlin</placeName>
-               <placeName type="alternative-name">Barlīn</placeName>
-               <placeName type="alternative-name">Reichshauptstadt Berlin</placeName>
-               <placeName type="alternative-name">Berolino</placeName>
-               <placeName type="legacy-name-merge">B-n</placeName>
+            <place xml:id="pmb772">
+               <placeName>Mariánské Lázně</placeName>
+               <placeName type="alternative-name">Marienbad</placeName>
+               <placeName type="legacy-name-merge">Výhledy [Mariánské Lázně-Úšovice]</placeName>
                <location type="coords">
-                  <geo>52,52437 13,41053</geo>
+                  <geo>49,964444 12,701944</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb151">Deutschland</placeName>
-                  <geo>51,5 10,5</geo>
+                  <placeName ref="pmb43430">Tschechien</placeName>
+                  <geo>49,75 15,0</geo>
+               </location>
+            </place>
+            <place xml:id="pmb50">
+               <placeName>Wien</placeName>
+               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
+               <placeName type="alternative-name">Bécs</placeName>
+               <placeName type="alternative-name">Land Wien</placeName>
+               <placeName type="alternative-name">Vídeň</placeName>
+               <placeName type="alternative-name">Wenia</placeName>
+               <placeName type="alternative-name">Beč</placeName>
+               <placeName type="ort_fruherer-name">Vindobona</placeName>
+               <placeName type="alternative-name">Vienna</placeName>
+               <location type="coords">
+                  <geo>48,208333 16,373056</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235218">Windmühlhöhe</placeName>
+                  <geo>48,24077 16,32092</geo>
                </location>
             </place>
             <place xml:id="pmb168940">
@@ -300,38 +315,6 @@
                   <geo>48,23056 16,3348</geo>
                </location>
             </place>
-            <place xml:id="pmb423">
-               <placeName>Tirol</placeName>
-               <location type="coords">
-                  <geo>47,25 11,33333</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
-               </location>
-            </place>
-            <place xml:id="pmb50">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <location type="coords">
-                  <geo>48,208333 16,373056</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
-               </location>
-            </place>
             <place xml:id="pmb708">
                <placeName>Kreuzbrunnen</placeName>
                <location type="coords">
@@ -342,24 +325,18 @@
                   <geo>49,964444 12,701944</geo>
                </location>
             </place>
-            <place xml:id="pmb772">
-               <placeName>Mariánské Lázně</placeName>
-               <placeName type="alternative-name">Mariánské Lázně</placeName>
-               <placeName type="alternative-name">Marienbad</placeName>
-               <placeName type="legacy-name-merge">Mariánské Lázně</placeName>
-               <placeName type="legacy-name-merge">Výhledy [Mariánské Lázně-Úšovice]</placeName>
-               <placeName type="ort_namensvariante">Marienbad</placeName>
+            <place xml:id="pmb423">
+               <placeName>Tirol</placeName>
                <location type="coords">
-                  <geo>49,964444 12,701944</geo>
+                  <geo>47,25 11,33333</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb43430">Tschechien</placeName>
-                  <geo>49,75 15,0</geo>
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
                </location>
             </place>
-            <place xml:id="pmb969">
+            <place xml:id="pmb969" ana="comment">
                <placeName>Südtirol</placeName>
-               <placeName type="legacy-name-merge">Südtirol</placeName>
                <placeName type="namensvariante">Autonome Provinz Bozen</placeName>
                <location type="coords">
                   <geo>46,71667 11,5</geo>
@@ -375,6 +352,21 @@
                <location type="located_in_place">
                   <placeName ref="pmb298373">Cisleithanien</placeName>
                   <geo>48,5 16,383333333333333</geo>
+               </location>
+            </place>
+            <place xml:id="pmb168">
+               <placeName>Berlin</placeName>
+               <placeName type="alternative-name">Hauptstadt Berlin</placeName>
+               <placeName type="alternative-name">Barlīn</placeName>
+               <placeName type="alternative-name">Reichshauptstadt Berlin</placeName>
+               <placeName type="alternative-name">Berolino</placeName>
+               <placeName type="legacy-name-merge">B-n</placeName>
+               <location type="coords">
+                  <geo>52,52437 13,41053</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb151">Deutschland</placeName>
+                  <geo>51,5 10,5</geo>
                </location>
             </place>
             <place xml:id="pmb988" ana="correspPlace">

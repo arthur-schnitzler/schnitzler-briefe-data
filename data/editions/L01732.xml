@@ -165,7 +165,7 @@
    <text>
       <body>
          <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00002-000-00289"/><rs ref="#pmb173" type="place">Rodaun</rs>, den <date>16. November
-                  1907</date>.</dateline><salute>Mein lieber Arthur!</salute></opener><p>Ich danke Ihnen herzlich für den lieben Gedanken, <rs type="person" ref="#pmb11737" subtype="implied">Papa</rs> einzuladen. Bitte, tun Sie es. Er wohnt <rs ref="#pmb40827" type="place">I. Himmelpfortgasse 17</rs>. Er wird erst zum
+                  1907</date>.</dateline><salute>Mein lieber Arthur!</salute></opener><p>Ich danke Ihnen herzlich für den lieben Gedanken, <rs type="person" ref="#pmb11737" subtype="implied">Papa</rs> einzuladen. Bitte, tun Sie es. Er wohnt <rs ref="#pmb257434" type="place">I. Himmelpfortgasse 17</rs>. Er wird erst zum
                Nachtmahl kommen und wir sind dann also vorher ja doch allein, umsomehr als ich Sie
                durch diese Zeilen vielmals bitte, mir zu erlauben, dass ich für meine Person schon
                um <time>½ 6</time> kommen darf, um Ihnen das Vorhandene von meinem <rs type="work" subtype="implied" ref="#pmb43478">Stück</rs> vorzulesen. Ich stehe dieser Sache so
@@ -199,6 +199,30 @@
                   </settlement>
                </death>
             </person>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
             <person xml:id="pmb12740">
                <persName>
                   <forename>Gustav</forename>
@@ -222,34 +246,6 @@
                      </location>
                   </settlement>
                </death>
-            </person>
-            <person xml:id="pmb2121">
-               <persName>
-                  <surname>Schnitzler</surname>
-                  <forename>Arthur</forename>
-               </persName>
-               <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb11737" ana="implied">
                <persName>
@@ -278,16 +274,14 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb43478" ana="implied">
-               <title type="main">Silvia im »Stern«</title>
-               <author role="hat-geschaffen" ref="pmb11740">Hofmannsthal, Hugo von</author>
+               <title>Silvia im »Stern«</title>
+               <author ref="pmb11740" role="hat-geschaffen">Hofmannsthal, Hugo von</author>
             </bibl>
          </listBibl>
          <listPlace>
             <place xml:id="pmb173">
                <placeName>Rodaun</placeName>
                <placeName type="legacy-name-merge">Rodaun bei Wien</placeName>
-               <placeName type="legacy-name-merge">Rodaun</placeName>
-               <placeName type="legacy-name-merge">Rodaun</placeName>
                <location type="coords">
                   <geo>48,132793312328 16,256152195922</geo>
                </location>
@@ -300,14 +294,18 @@
                   <geo>48,13333 16,3</geo>
                </location>
             </place>
-            <place xml:id="pmb40827">
-               <placeName>Himmelpfortgasse</placeName>
+            <place xml:id="pmb257434">
+               <placeName>Himmelpfortgasse 17</placeName>
                <location type="coords">
-                  <geo>48,205476 16,373959</geo>
+                  <geo>48,205449 16,374017</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb51">I., Innere Stadt</placeName>
                   <geo>48,20769 16,37049</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40827">Himmelpfortgasse</placeName>
+                  <geo>48,205476 16,373959</geo>
                </location>
             </place>
             <place xml:id="pmb168940" ana="correspPlace">

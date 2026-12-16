@@ -103,13 +103,13 @@
             <correspAction type="sent">
                <persName ref="#pmb11485">Goldmann, Paul</persName>
                <date when="1903-09-07" n="01">7. 9. 1903</date>
-               <placeName ref="#pmb100867">Rovereto</placeName>
+               <placeName ref="#pmb147062">Hotel Centrale Rovereto</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1903-09-08" notAfter="1903-09-12">[8. 9. 1903
                   – 12. 9. 1903?]</date>
-               <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+               <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11485">Goldmann, Paul</ref>
@@ -125,6 +125,7 @@
          <change who="LU" when="2024-07-02">Durchsicht</change>
          <change when="2024-07-03" who="LU">Index check</change>
          <change who="MAM" when="2024-08-01">Durchsicht</change>
+         <change who="SJ" when="2026-12-10">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -152,7 +153,7 @@
                Begriff i<c rendition="#langesS">s</c>t,<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ich in ein großes Unheil zu<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>türzen. Ich weiß in die<c rendition="#langesS">s</c>em <pb facs="HS.NZ85.1.3173_0056"/>Wider<c rendition="#langesS">s</c>treit der Empfindungen wieder nicht aus noch
                ein.</p><p><date when="1903-09-15">Heut</date> fahre ich ein paar Tage nach <rs type="place" ref="#pmb462">Venedig</rs>. Vor <date when="1903-09-21">Montag</date> bin ich kaum
                in <anchor type="commentary" xml:id="K_L03386-4"/><rs type="place" ref="#pmb50">Wien</rs><note type="commentary" corresp="K_L03386-4"><rs type="person" ref="#pmb11485">Goldmann</rs> war spätestens am <ref type="schnitzler-briefe" target="L03387" subtype="date-only"/> in <rs type="place" ref="#pmb50">Wien</rs>. Er und <rs type="person" ref="#pmb2121">Schnitzler</rs> sahen sich am <ref type="schnitzler-tagebuch" target="1903-09-18" subtype="date-only"/>, <ref type="schnitzler-tagebuch" target="1903-09-20" subtype="date-only"/> und <ref type="schnitzler-tagebuch" target="1903-09-21" subtype="date-only"/>.</note>. Natürlich wir<c rendition="#langesS">s</c>t Du Dich in
-               Deinen Rei<c rendition="#langesS">s</c>edispo<c rendition="#langesS">s</c>itionen durch mich keineswegs<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>tören la<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en. Wenn Du mir etwas<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chreiben will<c rendition="#langesS">s</c>t: <hi rend="latintype"><rs type="place" ref="#pmb462">Venedig</rs>, Poste restante</hi>.</p><closer>Ich grüße Dich und Deine <rs type="person" subtype="implied" ref="#pmb2173">Frau</rs> auf das Herzlich<c rendition="#langesS">s</c>te. <lb/>Dein treuer <lb/><signed>Paul Goldmn</signed></closer></div>
+               Deinen Rei<c rendition="#langesS">s</c>edispo<c rendition="#langesS">s</c>itionen durch mich keineswegs<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>tören la<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en. Wenn Du mir etwas<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chreiben will<c rendition="#langesS">s</c>t: <hi rend="latintype"><rs type="place" ref="#pmb649196">Venedig, Poste restante</rs></hi>.</p><closer>Ich grüße Dich und Deine <rs type="person" subtype="implied" ref="#pmb2173">Frau</rs> auf das Herzlich<c rendition="#langesS">s</c>te. <lb/>Dein treuer <lb/><signed>Paul Goldmn</signed></closer></div>
       </body>
       <back>
          <listPerson>
@@ -180,19 +181,13 @@
                   </settlement>
                </death>
             </person>
-            <person xml:id="pmb147065">
-               <persName>
-                  <forename>Emilio</forename>
-                  <surname>Rizzi</surname>
-               </persName>
-            </person>
             <person xml:id="pmb2121">
                <persName>
                   <surname>Schnitzler</surname>
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -201,7 +196,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -209,17 +204,14 @@
                      </location>
                   </settlement>
                </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
-            <person xml:id="pmb145973" ana="comment">
+            <person xml:id="pmb147065">
                <persName>
-                  <surname>?? [Partner von Theodore Rottenberg, Ende 1902/Anfang 1903]</surname>
+                  <forename>Emilio</forename>
+                  <surname>Rizzi</surname>
                </persName>
             </person>
-            <person xml:id="pmb2173" ana="comment">
+            <person xml:id="pmb2173" ana="implied">
                <persName>
                   <forename>Olga</forename>
                   <surname>Schnitzler</surname>
@@ -243,7 +235,7 @@
                   </settlement>
                </death>
             </person>
-            <person xml:id="pmb23674" ana="comment">
+            <person xml:id="pmb23674" ana="implied">
                <persName>
                   <forename>Theodore</forename>
                   <surname>Rottenberg</surname>
@@ -261,7 +253,7 @@
                   </settlement>
                </death>
             </person>
-            <person xml:id="pmb9598" ana="comment">
+            <person xml:id="pmb9598" ana="implied">
                <persName>
                   <forename>Ludwig</forename>
                   <surname>Rottenberg</surname>
@@ -284,6 +276,11 @@
                      </location>
                   </settlement>
                </death>
+            </person>
+            <person xml:id="pmb145973" ana="comment">
+               <persName>
+                  <surname>?? [Partner von Theodore Rottenberg, Ende 1902/Anfang 1903]</surname>
+               </persName>
             </person>
             <person xml:id="pmb23593" ana="implied">
                <persName>
@@ -337,7 +334,6 @@
          <listPlace>
             <place xml:id="pmb100867">
                <placeName>Rovereto</placeName>
-               <placeName type="legacy-name-merge">Rovereto</placeName>
                <location type="coords">
                   <geo>45,886444 11,045222</geo>
                </location>
@@ -353,32 +349,15 @@
                   <geo>45,886444 11,045222</geo>
                </location>
             </place>
-            <place xml:id="pmb462">
-               <placeName>Venedig</placeName>
-               <placeName type="alternative-name">Venedig</placeName>
-               <placeName type="legacy-name-merge">Venice</placeName>
-               <placeName type="legacy-name-merge">Venedig</placeName>
-               <location type="coords">
-                  <geo>45,43713 12,33265</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb40306">Italien</placeName>
-                  <geo>42,83333 12,83333</geo>
-               </location>
-            </place>
-            <place xml:id="pmb50">
+            <place xml:id="pmb50" ana="comment">
                <placeName>Wien</placeName>
                <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
                <placeName type="alternative-name">Bécs</placeName>
                <placeName type="alternative-name">Land Wien</placeName>
                <placeName type="alternative-name">Vídeň</placeName>
                <placeName type="alternative-name">Wenia</placeName>
                <placeName type="alternative-name">Beč</placeName>
                <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
                <placeName type="alternative-name">Vienna</placeName>
                <location type="coords">
                   <geo>48,208333 16,373056</geo>
@@ -387,16 +366,37 @@
                   <placeName ref="pmb41240">Österreich</placeName>
                   <geo>47,33333 13,33333</geo>
                </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235218">Windmühlhöhe</placeName>
+                  <geo>48,24077 16,32092</geo>
+               </location>
+            </place>
+            <place xml:id="pmb462">
+               <placeName>Venedig</placeName>
+               <placeName type="legacy-name-merge">Venice</placeName>
+               <location type="coords">
+                  <geo>45,43713 12,33265</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40306">Italien</placeName>
+                  <geo>42,83333 12,83333</geo>
+               </location>
+            </place>
+            <place xml:id="pmb649196">
+               <placeName>Fondaco dei Tedeschi</placeName>
+               <location type="coords">
+                  <geo>45,43824 12,33673</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb462">Venedig</placeName>
+                  <geo>45,43713 12,33265</geo>
+               </location>
             </place>
             <place xml:id="pmb30" ana="comment">
                <placeName>Salzburg</placeName>
                <placeName type="alternative-name">Iuvavum</placeName>
-               <placeName type="legacy-name-merge">Salzburg</placeName>
-               <placeName type="alternative-name">Salzburg</placeName>
                <placeName type="legacy-name-merge">Salzburg Stadt</placeName>
-               <placeName type="legacy-name-merge">Salzburg</placeName>
                <placeName type="legacy-name-merge">Salzburg?</placeName>
-               <placeName type="legacy-name-merge">Salzburg</placeName>
                <location type="coords">
                   <geo>47,80067 13,04532</geo>
                </location>
@@ -409,7 +409,6 @@
                <placeName>Lago di Garda</placeName>
                <placeName type="alternative-name">Gardasee</placeName>
                <placeName type="alternative-name">Lake Garda</placeName>
-               <placeName type="legacy-name-merge">Gardasee</placeName>
                <location type="coords">
                   <geo>45,6316 10,660517</geo>
                </location>

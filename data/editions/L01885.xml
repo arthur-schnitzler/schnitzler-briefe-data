@@ -134,13 +134,13 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1909-11-07" n="01">7. 11. 1909</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb40297" evidence="conjecture">Hofmannsthal-Schlössl</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1909-11-07" notAfter="1909-11-09">[7. 11. 1909
                   – 11. 11. 1909?]</date>
-               <placeName ref="#pmb168940">Edmund-Weiß-Gasse 7</placeName>
+               <placeName ref="#pmb168940" evidence="conjecture">Edmund-Weiß-Gasse 7</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -156,6 +156,7 @@
          <change who="GHS" when="2020-04-28">Durchsicht</change>
          <change who="MAM" when="2020-07-01">Index check</change>
          <change when="2020-07-02" who="MAM">Durchsicht</change>
+         <change who="MAM" when="2026-12-17">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -164,8 +165,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00013"/><date>Sonntag 7/11 09</date>.</dateline><salute>mein lieber Arthur</salute></opener><p>wir waren <anchor type="commentary" xml:id="K_L01885-1"/>neulich<note type="commentary" corresp="K_L01885-1"><ref target="1909-11-01" type="schnitzler-tagebuch" subtype="Cf"/>.
-               </note><space unit="chars" quantity="1"/><c rendition="#langesS">s</c>o eifrig mit mehr und minder energi<c rendition="#langesS">s</c>chen dramaturgi<c rendition="#langesS">s</c>chen Vor<c rendition="#langesS">s</c>chlägen, da<c rendition="#langesS">s</c>s
+         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00013"/><date>Sonntag 7/11 09</date>.</dateline><salute>mein lieber Arthur</salute></opener><p>wir waren <rs type="event" subtype="implied" ref="#pmb46528">neulich</rs><space unit="chars" quantity="1"/><c rendition="#langesS">s</c>o eifrig mit mehr und minder energi<c rendition="#langesS">s</c>chen dramaturgi<c rendition="#langesS">s</c>chen Vor<c rendition="#langesS">s</c>chlägen, da<c rendition="#langesS">s</c>s
                vielleicht nicht ganz deutlich <del rend="strikethrough">f</del> geworden i<c rendition="#langesS">s</c>t, wie<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ehr man unter dem <hi rend="latintype">charme</hi> der eigentlichen Haupthandlung
                des <rs type="work" ref="#pmb29937" subtype="implied">Stückes</rs> war. Es i<c rendition="#langesS">s</c>t eine
                außerordentliche Woltat, einmal durch<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>prungwei<c rendition="#langesS">s</c>e Vi<c rendition="#langesS">s</c>ionen vorwärts gebracht zu
@@ -179,7 +179,7 @@
                Stück <rs ref="#pmb29937" type="work" subtype="implied">Medardus</rs> – <rs type="work" subtype="implied" ref="#pmb29937">Helene</rs> a. von<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ich<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>elb<c rendition="#langesS">s</c>t,
                b von der höch<c rendition="#langesS">s</c>t gei<c rendition="#langesS">s</c>treich verwendeten, occulten Nachbar<c rendition="#langesS">s</c>chaft der dämoni<c rendition="#langesS">s</c>chen <rs type="person" ref="#pmb4769" subtype="implied">Napoléon</rs>-Figur – und c – aber
                dies c ko<c rendition="#gemination-m">mm</c>t<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ehr<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>pät – von dem übrigen Beiwerk.</p><p>Es mü<c rendition="#langesS">s</c>ste<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ich mit dem Stück ein <hi rend="underline" n="1"><c rendition="#langesS">s</c>tarker</hi> Theater<c rendition="#langesS">s</c>ieg
-               gewinnen la<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en, aber mit Opferung des <anchor type="commentary" xml:id="K_L01885-2"/>Bagage-trains<note type="commentary" corresp="K_L01885-2">Bagage-train: Versorgungszug</note>.</p><p>Ich bin <rs type="work" subtype="implied" ref="#pmb41611">fleißig</rs> und nähere
+               gewinnen la<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en, aber mit Opferung des <anchor type="commentary" xml:id="K_L01885-1"/>Bagage-trains<note type="commentary" corresp="K_L01885-1">Bagage-train: Versorgungszug</note>.</p><p>Ich bin <rs type="work" subtype="implied" ref="#pmb41611">fleißig</rs> und nähere
                mich dem Ende.</p><closer>Ihr<lb/><signed>Hugo.</signed></closer></div>
       </body>
       <back>
@@ -214,7 +214,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -223,7 +223,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -231,10 +231,6 @@
                      </location>
                   </settlement>
                </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb4769" ana="implied">
                <persName>
@@ -247,12 +243,6 @@
                      <placeName type="pref">Ajaccio</placeName>
                      <location>
                         <geo>41,91886 8,73812</geo>
-                     </location>
-                  </settlement>
-                  <settlement ref="pmb45229">
-                     <placeName type="pref">Maison Bonaparte</placeName>
-                     <location>
-                        <geo>41,91802 8,73854</geo>
                      </location>
                   </settlement>
                </birth>
@@ -269,21 +259,39 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb29937" ana="implied">
-               <title type="main">Der junge Medardus. Dramatische Historie in einem Vorspiel und fünf Aufzügen</title>
+               <title>Der junge Medardus. Dramatische Historie in einem Vorspiel und fünf Aufzügen</title>
                <title type="werk_bibliografische-angabe">Der junge Medardus. Dramatische Historie in einem Vorspiel und fünf Aufzügen. Berlin: S. Fischer [26.10.]1910</title>
                <title type="werk_arbeitstitel">Altwiener Stück</title>
                <title type="werk_arbeitstitel">Doppelselbstmord</title>
                <title type="legacy-name-merge">Der junge Medardus</title>
-               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
             </bibl>
             <bibl xml:id="pmb41611" ana="implied">
-               <title type="main">Cristinas Heimreise. Komödie</title>
+               <title>Cristinas Heimreise. Komödie</title>
                <title type="werk_link">http://ds.ub.uni-bielefeld.de/viewer/image/1667898/1/LOG_0000/</title>
                <title type="werk_arbeitstitel">Florindos Werk</title>
-               <author role="hat-geschaffen" ref="pmb11740">Hofmannsthal, Hugo von</author>
+               <author ref="pmb11740" role="hat-geschaffen">Hofmannsthal, Hugo von</author>
             </bibl>
          </listBibl>
          <listPlace>
+            <place xml:id="pmb40297" ana="correspPlace">
+               <placeName>Hofmannsthal-Schlössl</placeName>
+               <location type="coords">
+                  <geo>48,133611 16,255556</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40103">Ketzergasse</placeName>
+                  <geo>48,133896 16,272342</geo>
+               </location>
+            </place>
             <place xml:id="pmb168940" ana="correspPlace">
                <placeName>Edmund-Weiß-Gasse 7</placeName>
                <placeName type="ort_fruherer-name">Spöttelgasse 7</placeName>
@@ -303,29 +311,20 @@
                   <geo>48,23056 16,3348</geo>
                </location>
             </place>
-            <place xml:id="pmb50" ana="correspPlace">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <location type="coords">
-                  <geo>48,208333 16,373056</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
-               </location>
-            </place>
          </listPlace>
+         <listEvent>
+            <event xml:id="pmb46528" ana="implied">
+               <eventName n="Private Lesung">Private Lesung von Der junge Medardus, 1.11.1909</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     <location>
+                        <geo>48,2304 16,33472</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

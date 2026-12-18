@@ -307,8 +307,7 @@
          <listBibl>
             <bibl xml:id="pmb29853" ana="comment">
                <title type="main">Lieutenant Gustl. Novelle</title>
-               <title type="werk_bibliografische-angabe">Arthur Schnitzler: Lieutenant Gustl. In:
-                  Neue Freie Presse, Nr. 13053, 25. 12. 1900, Morgenblatt, S. 34–41</title>
+               <title type="werk_bibliografische-angabe">Arthur Schnitzler: Lieutenant Gustl. In: Neue Freie Presse, Nr. 13053, 25. 12. 1900, Morgenblatt, S. 34–41</title>
                <title type="werk_link">http://anno.onb.ac.at/cgi-content/anno?aid=nfp&amp;datum=19001225&amp;seite=34</title>
                <title type="werk_namensvariante">Leutnant Gustl</title>
                <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
@@ -351,27 +350,22 @@
                   <geo>48,23056 16,3348</geo>
                </location>
             </place>
-            <place xml:id="pmb50" ana="correspPlace">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt
-                  Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
+            <place xml:id="pmb40297" ana="correspPlace">
+               <placeName>Hofmannsthal-Schlössl</placeName>
                <location type="coords">
-                  <geo>48,208333 16,373056</geo>
+                  <geo>48,133611 16,255556</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40103">Ketzergasse</placeName>
+                  <geo>48,133896 16,272342</geo>
                </location>
             </place>
          </listPlace>
@@ -424,6 +418,30 @@
                </location>
             </org>
          </listOrg>
+         <listEvent>
+            <event xml:id="pmb43905" ana="comment">
+               <eventName n="Vortrag">Vortrag von Der Dichter und diese Zeit, 17.1.1907</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb234823">Galerie Miethke</placeName>
+                     <location>
+                        <geo>48,207163 16,369299</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+            <event xml:id="pmb46314" ana="implied">
+               <eventName n="Vorlesung">Lesung von Beer-Hofmann, Salten, Schnitzler, Wassermann, 10.2.1907</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb4">Bösendorfer-Saal</placeName>
+                     <location>
+                        <geo>48,209167 16,366111</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

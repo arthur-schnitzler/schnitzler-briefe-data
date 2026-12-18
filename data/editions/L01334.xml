@@ -245,12 +245,6 @@
                         <geo>52,52437 13,41053</geo>
                      </location>
                   </settlement>
-                  <settlement ref="pmb253956">
-                     <placeName type="pref">Ungersche Klinik</placeName>
-                     <location>
-                        <geo>52,5037 13,3567</geo>
-                     </location>
-                  </settlement>
                </death>
             </person>
             <person xml:id="pmb11485">
@@ -384,12 +378,6 @@
                </persName>
                <birth>
                   <date when="1880-03-16">1880-03-16</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
                   <settlement ref="pmb207076">
                      <placeName type="pref">Strauchgasse 1</placeName>
                      <location>
@@ -639,6 +627,19 @@
                </location>
             </org>
          </listOrg>
+         <listEvent>
+            <event xml:id="pmb44934" ana="comment">
+               <eventName n="Theateruraufführung">Uraufführung von Elektra, 30.10.1903</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb208">Kleines Theater</placeName>
+                     <location>
+                        <geo>52,517222 13,389167</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

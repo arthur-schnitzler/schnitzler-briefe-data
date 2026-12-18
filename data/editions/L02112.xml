@@ -136,13 +136,13 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1913-01-03" n="01">3. 1. 1913</date>
-               <placeName ref="#pmb33996">Neubeuern</placeName>
+               <placeName ref="#pmb649248" evidence="internal">Schloss Neubeuern</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1913-01-04" notAfter="1913-01-08">[4. 1. 1913
                   – 8. 1. 1913?]</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -158,6 +158,7 @@
          <change who="GHS" when="2020-05-05">Durchsicht</change>
          <change who="MAM" when="2020-08-26">Durchsicht</change>
          <change when="2020-08-27" who="MAM">Index check</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -166,7 +167,8 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><seg type="letterhead"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00087"/><hi rend="pre-print">Schloss <rs ref="#pmb33996" type="place">Neubeuern</rs><space unit="chars" quantity="1"/><hi rend="superscript">a</hi>/Inn</hi></seg><seg type="letterhead"><hi rend="pre-print">Oberbayern</hi></seg><dateline rend="right"><date>3 I 13</date>.</dateline><salute rend="inline">mein lieber Arthur</salute></opener><p>Dr. <rs ref="#pmb11227" type="person">Eger</rs> hat am <date>28. XII.</date> die
+         <div type="writingSession" n="1"><opener><seg type="letterhead"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00087"/><hi rend="pre-print"><rs ref="#pmb649248" type="place">Schloss Neubeuern
+                     <space unit="chars" quantity="1"/><hi rend="superscript">a</hi>/Inn</rs></hi></seg><seg type="letterhead"><hi rend="pre-print">Oberbayern</hi></seg><dateline rend="right"><date>3 I 13</date>.</dateline><salute rend="inline">mein lieber Arthur</salute></opener><p>Dr. <rs ref="#pmb11227" type="person">Eger</rs> hat am <date>28. XII.</date> die
                Sache durch ein directes Ge<c rendition="#langesS">s</c>präch mit <rs ref="#pmb12948" type="person">Thimig</rs>
                recht gut eingeleitet so da<c rendition="#langesS">s</c>s ich nun ganz ausnahmswei<c rendition="#langesS">s</c>e die <del rend="strikethrough">directe</del> Bitte an Sie<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>tellen möchte, eine Begegnung mit
                dem gleichen Mann mir zu Liebe und mit directem Hinweis auf meine Per<c rendition="#langesS">s</c>on und meine an
@@ -388,15 +390,14 @@
                   <geo>48,13333 16,3</geo>
                </location>
             </place>
-            <place xml:id="pmb33996">
-               <placeName>Neubeuern</placeName>
-               <placeName type="legacy-name">Neubeuern</placeName>
+            <place xml:id="pmb649248">
+               <placeName>Schloss Neubeuern</placeName>
                <location type="coords">
-                  <geo>47,77368 12,14002</geo>
+                  <geo>47,7751921683448 12,1395994437405</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb151">Deutschland</placeName>
-                  <geo>51,5 10,5</geo>
+                  <placeName ref="pmb33996">Neubeuern</placeName>
+                  <geo>47,77368 12,14002</geo>
                </location>
             </place>
             <place xml:id="pmb866">
@@ -449,7 +450,7 @@
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb44649.html</idno>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb48198">Redoutensäle</placeName>
+                  <placeName ref="pmb48198">Redoutensäle [Hofburg]</placeName>
                   <geo>48,206783 16,366551</geo>
                   <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/48198/</idno>
                   <idno type="URL" subtype="geschichtewiki">https://www.geschichtewiki.wien.gv.at/Redoutensäle</idno>
@@ -486,6 +487,9 @@
                   <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q109377820</idno>
                   <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb14.html</idno>
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb14.html</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14147</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832|https://ibsenstage.hf.uio.no/pages/venue/14147</idno>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb185621">Burgtheater [Altes Burgtheater]</placeName>
@@ -495,6 +499,7 @@
                   <idno type="URL" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb185621.html</idno>
                   <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb185621.html</idno>
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb185621.html</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/20773</idno>
                </location>
             </org>
          </listOrg>

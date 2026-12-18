@@ -266,14 +266,27 @@
          </listBibl>
          <listPlace>
             <place xml:id="pmb43280">
-               <placeName>Jantsch-Theater</placeName>
+               <placeName>Lustspieltheater [Wien]</placeName>
+               <placeName type="ort_namensvariante">Lustspielkino</placeName>
+               <placeName type="ort_namensvariante">Fürsttheater</placeName>
+               <placeName type="ort_namensvariante">Jantschtheater</placeName>
+               <placeName type="ort_namensvariante">Kino-Lustspieltheater</placeName>
+               <placeName type="legacy-name-merge">Jantsch-Theater</placeName>
                <placeName type="ort_fruherer-name">Fürst-Theater</placeName>
                <location type="coords">
-                  <geo>48,217566 16,3957</geo>
+                  <geo>48,21766 16,3957</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb8">Prater</placeName>
+                  <geo>48,194558 16,430054</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb50">Wien</placeName>
                   <geo>48,208333 16,373056</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb52">II., Leopoldstadt</placeName>
+                  <geo>48,21667 16,4</geo>
                </location>
             </place>
             <place xml:id="pmb49">
@@ -303,26 +316,18 @@
                   <geo>48,215516628628 16,356475515829</geo>
                </location>
             </place>
-            <place xml:id="pmb50" ana="correspPlace">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
+            <place xml:id="pmb192623" ana="correspPlace">
+               <placeName>Salesianergasse 12</placeName>
                <location type="coords">
-                  <geo>48,208333 16,373056</geo>
+                  <geo>48,198484 16,380905</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
+                  <placeName ref="pmb76">Salesianergasse</placeName>
+                  <geo>48,199226239476 16,380633449365</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb53">III., Landstraße</placeName>
+                  <geo>48,19811 16,39482</geo>
                </location>
             </place>
          </listPlace>
@@ -342,7 +347,7 @@
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb44649.html</idno>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb48198">Redoutensäle</placeName>
+                  <placeName ref="pmb48198">Redoutensäle [Hofburg]</placeName>
                   <geo>48,206783 16,366551</geo>
                   <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/48198/</idno>
                   <idno type="URL" subtype="geschichtewiki">https://www.geschichtewiki.wien.gv.at/Redoutensäle</idno>
@@ -379,6 +384,9 @@
                   <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q109377820</idno>
                   <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb14.html</idno>
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb14.html</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14147</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832|https://ibsenstage.hf.uio.no/pages/venue/14147</idno>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb185621">Burgtheater [Altes Burgtheater]</placeName>
@@ -388,9 +396,23 @@
                   <idno type="URL" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb185621.html</idno>
                   <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb185621.html</idno>
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb185621.html</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/20773</idno>
                </location>
             </org>
          </listOrg>
+         <listEvent>
+            <event xml:id="pmb45842" ana="implied">
+               <eventName n="Theateraufführung">Aufführung von Theodora, 11.1.1899</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb1209">Lustspieltheater [Wien]</placeName>
+                     <location>
+                        <geo>48,21766 16,3957</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

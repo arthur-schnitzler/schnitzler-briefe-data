@@ -161,7 +161,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -170,7 +170,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -178,6 +178,10 @@
                      </location>
                   </settlement>
                </death>
+               <sex value="male"/>
+               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
+               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
+               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb18404" ana="implied">
                <persName>
@@ -220,7 +224,6 @@
                   <geo>48,21126 16,34706</geo>
                </location>
             </place>
-            <error type="place">46261</error>
             <place xml:id="pmb168940" ana="correspPlace">
                <placeName>Edmund-Weiß-Gasse 7</placeName>
                <placeName type="ort_fruherer-name">Spöttelgasse 7</placeName>
@@ -238,6 +241,20 @@
                <location type="located_in_place">
                   <placeName ref="pmb133">Edmund-Weiß-Gasse</placeName>
                   <geo>48,23056 16,3348</geo>
+               </location>
+            </place>
+            <place xml:id="pmb257071" ana="correspPlace">
+               <placeName>Elisabethstraße 6</placeName>
+               <location type="coords">
+                  <geo>48,202076 16,367961</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb795">Elisabethstraße [Wien]</placeName>
+                  <geo>48,202505409168 16,365996258067</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb51">I., Innere Stadt</placeName>
+                  <geo>48,20769 16,37049</geo>
                </location>
             </place>
          </listPlace>

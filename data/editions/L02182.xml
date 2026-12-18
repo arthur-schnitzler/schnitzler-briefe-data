@@ -138,13 +138,13 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1914-06-13" n="01">[13. 6. 1914]</date>
-               <placeName ref="#pmb173">Rodaun</placeName>
+               <placeName ref="#pmb40297" evidence="internal">Hofmannsthal-Schlössl</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1914-06-14" notAfter="1914-06-18">[14. 6. 1914
                   – 18. 6. 1914?]</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -160,6 +160,7 @@
          <change who="GHS" when="2020-05-06">Durchsicht</change>
          <change who="MAM" when="2020-08-26">Index check</change>
          <change when="2020-08-27" who="MAM">Durchsicht</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -494,6 +495,24 @@
                <location type="located_in_place">
                   <placeName ref="pmb150">Sternwartestraße</placeName>
                   <geo>48,23099349198 16,340117830625</geo>
+               </location>
+            </place>
+            <place xml:id="pmb40297" ana="correspPlace">
+               <placeName>Hofmannsthal-Schlössl</placeName>
+               <location type="coords">
+                  <geo>48,133611 16,255556</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40103">Ketzergasse</placeName>
+                  <geo>48,133896 16,272342</geo>
                </location>
             </place>
          </listPlace>

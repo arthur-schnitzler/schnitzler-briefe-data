@@ -161,30 +161,6 @@
       </body>
       <back>
          <listPerson>
-            <person xml:id="pmb2121">
-               <persName>
-                  <surname>Schnitzler</surname>
-                  <forename>Arthur</forename>
-               </persName>
-               <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </death>
-            </person>
             <person xml:id="pmb11740">
                <persName>
                   <forename>Hugo von</forename>
@@ -233,6 +209,34 @@
                   </settlement>
                </death>
             </person>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+               <sex value="male"/>
+               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
+               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
+               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
+            </person>
             <person xml:id="pmb2173">
                <persName>
                   <forename>Olga</forename>
@@ -260,11 +264,11 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb29925">
-               <title>Elektra, op. 58</title>
+               <title type="main">Elektra, op. 58</title>
                <title type="legacy-name-merge">Elektra</title>
                <title type="legacy-name-merge">Elektra</title>
-               <author ref="pmb12870" role="hat-geschaffen-vertonung">Strauss, Richard</author>
-               <author ref="pmb11740" role="hat-geschaffen-textgrundlage-von">Hofmannsthal, Hugo von</author>
+               <author role="hat-geschaffen-vertonung" ref="pmb12870">Strauss, Richard</author>
+               <author role="hat-geschaffen-textgrundlage-von" ref="pmb11740">Hofmannsthal, Hugo von</author>
             </bibl>
          </listBibl>
          <listPlace>
@@ -309,6 +313,17 @@
          <listEvent>
             <event xml:id="pmb46467" ana="implied">
                <eventName n="Generalprobe">Generalprobe von Elektra, 22.3.1909</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb15">Oper</placeName>
+                     <location>
+                        <geo>48,203 16,3691</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+            <event xml:id="pmb46480" ana="implied">
+               <eventName n="Theaterpremiere">Premiere von Elektra, 24.3.1909</eventName>
                <listPlace>
                   <place>
                      <placeName role="veranstaltet in" ref="pmb15">Oper</placeName>

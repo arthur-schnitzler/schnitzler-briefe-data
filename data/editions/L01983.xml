@@ -136,12 +136,12 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1910-11-21" n="01">[21. 11. 1910]</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb40297" evidence="conjecture">Hofmannsthal-Schlössl</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1910-11-21" notAfter="1910-11-23">[21. 11. 1910 – 25. 11. 1910?]</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -157,6 +157,7 @@
          <change who="GHS" when="2020-05-02">Durchsicht</change>
          <change who="MAM" when="2020-07-16">Durchsicht</change>
          <change when="2020-07-17" who="MAM">Index check</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -165,9 +166,8 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00047"/><date>Montg.</date></dateline><salute>mein lieber Arthur,</salute></opener><p>ich glaube es i<c rendition="#langesS">s</c>t be<c rendition="#langesS">s</c><c rendition="#langesS">s</c>er, ich verzichte auf die <anchor type="commentary" xml:id="K_L01983-1"/>Generalprobe<note type="commentary" corresp="K_L01983-1"><ref target="1910-11-23" type="schnitzler-tagebuch" subtype="See"/>.
-               </note> und gehe nur in die <anchor type="commentary" xml:id="K_L01983-2"/><rs type="work" subtype="implied" ref="#pmb29937">Vor<c rendition="#langesS">s</c>tellung</rs><note type="commentary" corresp="K_L01983-2"><ref target="1910-11-24" type="schnitzler-tagebuch" subtype="See"/>.
-               </note>. Die Generalprobe, dann E<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en in der Stadt, dann Herausfahren ko<c rendition="#langesS">s</c>tet mich
+         <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00047"/><date>Montg.</date></dateline><salute>mein lieber Arthur,</salute></opener><p>ich glaube es i<c rendition="#langesS">s</c>t be<c rendition="#langesS">s</c><c rendition="#langesS">s</c>er, ich verzichte auf die <rs type="event" subtype="implied" ref="#pmb47048">Generalprobe</rs> und gehe nur in die 
+               <rs type="event" subtype="implied" ref="#pmb35251"><rs type="work" subtype="implied" ref="#pmb29937">Vor<c rendition="#langesS">s</c>tellung</rs></rs>. Die Generalprobe, dann E<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en in der Stadt, dann Herausfahren ko<c rendition="#langesS">s</c>tet mich
                einen ganzen Tag, den <date>Do<c rendition="#gemination-n">nn</c>erstag</date> bin ich
                ohnedies <pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00048"/>in <rs ref="#pmb50" type="place">Wien</rs>, wenn dies nun<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chon der 2<hi rend="superscript">te</hi>
                Tag i<c rendition="#langesS">s</c>t den ich ohne Ruhe, ohne Arbeit oder Concentration zer<c rendition="#langesS">s</c>treut hinbringe, bin
@@ -280,7 +280,49 @@
                   <geo>48,23099349198 16,340117830625</geo>
                </location>
             </place>
+            <place xml:id="pmb40297" ana="correspPlace">
+               <placeName>Hofmannsthal-Schlössl</placeName>
+               <location type="coords">
+                  <geo>48,133611 16,255556</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40103">Ketzergasse</placeName>
+                  <geo>48,133896 16,272342</geo>
+               </location>
+            </place>
          </listPlace>
+         <listEvent>
+            <event xml:id="pmb35251" ana="implied">
+               <eventName n="Theateruraufführung">Uraufführung von Der junge Medardus, 24.11.1910</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName>
+                     <location>
+                        <geo>48,210333 16,361139</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+            <event xml:id="pmb47048" ana="implied">
+               <eventName n="Generalprobe">Generalprobe Der junge Medardus, 23.11.1910</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName>
+                     <location>
+                        <geo>48,210333 16,361139</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

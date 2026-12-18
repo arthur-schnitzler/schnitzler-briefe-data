@@ -82,7 +82,7 @@
                               <extent>
                                  <measure unit="blatt" quantity="1"/>
                                  <measure unit="seite" quantity="3"/>
-                                 <measure unit="zeichenanzahl" quantity="796"/>
+                                 <measure unit="zeichenanzahl" quantity="795"/>
                               </extent>
                               <support>Briefpapier mit Trauerrand</support>
                            </supportDesc>
@@ -121,13 +121,13 @@
             <correspAction type="sent">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date when="1912-06-13" n="01">1[3?]. 6. 1912</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date evidence="conjecture" notBefore="1912-06-13" notAfter="1912-06-15">[13. 6. 1912
                   – 17. 6. 1912?]</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb40297" evidence="conjecture">Hofmannsthal-Schlössl</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -144,6 +144,7 @@
          <change who="GHS" when="2019-03-19">2. Durchsicht</change>
          <change who="MAM" when="2020-08-13">Durchsicht</change>
          <change when="2020-08-14" who="MAM">Index check</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -152,7 +153,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><dateline><seg rend="left"><pb facs="Hs-30885,145_001"/><hi rend="pre-print">A. S.</hi></seg><seg rend="right"><rs ref="#pmb50" type="place">Wien</rs>, <date>12. 6. 912</date></seg></dateline></opener><p><salute>Mein lieber Hugo,</salute> für Ihren<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chönen Brief, der mir ans Herz
+         <div type="writingSession" n="1"><opener><dateline><seg rend="left"><pb facs="Hs-30885,145_001"/><hi rend="pre-print">A. S.</hi></seg><seg rend="right"><rs ref="#pmb50" type="place">Wien</rs>, <date>12. 6. 912</date></seg></dateline></opener><p><salute>Mein lieber Hugo,</salute> für Ihren<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chönen <rs type="letter" subtype="implied" ref="#L02074">Brief</rs>, der mir ans Herz
                gegriffen hat, muß ich Ihnen gleich danken. Zu erwidern hab ich nur mit dem Wun<c rendition="#langesS">s</c>ch,
                da<c rendition="#langesS">s</c>s es zwi<c rendition="#langesS">s</c>chen uns bleibe, wie es war und i<c rendition="#langesS">s</c>t, was die unzer<c rendition="#langesS">s</c>törbare innere
                Verknüpfg anbelangt – da<c rendition="#langesS">s</c>s aber die äußern Verknüpfungen<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ich etwas <pb facs="Hs-30885,145_002"/>häufiger ergeben<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ollten, als bisher. Denn das
@@ -162,9 +163,9 @@
                   <pb facs="Hs-30885,145_001"/>jetzt mach ich mich eben fertig, um <anchor type="commentary" xml:id="K_L02075-2"/>nach <rs ref="#pmb652" type="place">Prag</rs><note type="commentary" corresp="K_L02075-2">Da er erst für den <ref target="1912-06-13" type="schnitzler-tagebuch" subtype="date-only"/> im <rs type="work" ref="#pmb33243">Tagebuch</rs> festhielt, zu packen und abzureisen,
                   ohnedies nur einen Tag in <rs ref="#pmb652" type="place">Prag</rs> blieb und am
                      <ref target="1912-06-15" type="schnitzler-tagebuch" subtype="date-only"/>
-                  bereits retour fuhr, dürfte die Datierung <rs type="person" ref="#pmb2121">Schnitzlers</rs> nicht stimmen. Am <ref target="1912-06-14" type="schnitzler-tagebuch" subtype="date-only"/> wurde <rs type="work" ref="#pmb29985">Der einsame Weg</rs> am <rs type="place" ref="#pmb91">Neuen
+                  bereits retour fuhr, dürfte die Datierung <rs type="person" ref="#pmb2121">Schnitzlers</rs> nicht stimmen. Am <ref target="pmb47451" type="schnitzler-kultur" subtype="date-only"/> wurde <rs type="work" ref="#pmb29985">Der einsame Weg</rs> am <rs type="place" ref="#pmb91">Neuen
                      Deutschen Theater</rs> aufgeführt. Laut Ankündigung war es der 12. Teil des
-                  »Arthur Schnitzler-Zyklus«.</note> zu fahren, wo ich gezy<subst><del rend="overwritten">c</del><add place="inline">k</add></subst>elt werde. Ich<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>oll mir den <rs ref="#pmb29985" type="work">Eins. Weg</rs>
+                  »Arthur Schnitzler-Zyklus«.</note> zu fahren, wo ich gezy<subst><del rend="overwritten">c</del><add place="inline">k</add></subst>elt werde. Ich<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>oll mir den <rs type="event" subtype="implied" ref="#pmb47451"><rs ref="#pmb29985" type="work">Eins. Weg</rs></rs>
                vor<c rendition="#langesS">s</c>pielen la<c rendition="#langesS">s</c><c rendition="#langesS">s</c>en.</p><closer>Wir grüßen Euch herzlich<c rendition="#langesS">s</c>t<lb/> Ihr<lb/><signed>Arthur</signed></closer></div>
       </body>
       <back>
@@ -313,7 +314,38 @@
                   <geo>48,23099349198 16,340117830625</geo>
                </location>
             </place>
+            <place xml:id="pmb40297" ana="correspPlace">
+               <placeName>Hofmannsthal-Schlössl</placeName>
+               <location type="coords">
+                  <geo>48,133611 16,255556</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40103">Ketzergasse</placeName>
+                  <geo>48,133896 16,272342</geo>
+               </location>
+            </place>
          </listPlace>
+         <listEvent>
+            <event xml:id="pmb47451" ana="implied">
+               <eventName n="Theaterpremiere">Premiere von Der einsame Weg, 14.6.1912</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb91">Neues Deutsches Theater</placeName>
+                     <location>
+                        <geo>50,080556 14,432778</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

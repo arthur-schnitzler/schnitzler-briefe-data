@@ -150,7 +150,7 @@
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1916-07-25" notAfter="1916-07-29">[25. 7. 1916
                   – 29. 7. 1916?]</date>
-               <placeName ref="#pmb34401">Altaussee</placeName>
+               <placeName ref="#pmb34387" evidence="conjecture">Villa Annerl</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -166,6 +166,7 @@
          <change who="GHS" when="2020-05-08">Durchsicht</change>
          <change who="MAM" when="2020-08-31">Index check</change>
          <change when="2020-09-01" who="MAM">Durchsicht</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -291,12 +292,6 @@
                </persName>
                <birth>
                   <date when="1880-03-16">1880-03-16</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
                   <settlement ref="pmb207076">
                      <placeName type="pref">Strauchgasse 1</placeName>
                      <location>
@@ -325,12 +320,6 @@
                      <placeName type="pref">Hinterbrühl</placeName>
                      <location>
                         <geo>48,08611 16,24809</geo>
-                     </location>
-                  </settlement>
-                  <settlement ref="pmb145165">
-                     <placeName type="pref">Hauptstraße 56 [Hinterbrühl]</placeName>
-                     <location>
-                        <geo>48,08736 16,24924</geo>
                      </location>
                   </settlement>
                </birth>
@@ -396,6 +385,23 @@
                <location type="located_in_place">
                   <placeName ref="pmb429">Salzkammergut</placeName>
                   <geo>47,75 13,5</geo>
+               </location>
+            </place>
+            <place xml:id="pmb34387" ana="correspPlace">
+               <placeName>Villa Annerl</placeName>
+               <placeName type="ort_fruherer-name">Gästehaus Dr. Schachl</placeName>
+               <placeName type="ort_namensvariante">Fischerndorf 79</placeName>
+               <placeName type="ort_namensvariante">Haus Anderl</placeName>
+               <location type="coords">
+                  <geo>47,6416 13,77095</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb34401">Altaussee</placeName>
+                  <geo>47,639444 13,763333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb34402">Fischerndorf</placeName>
+                  <geo>47,63333 13,76667</geo>
                </location>
             </place>
             <place xml:id="pmb415" ana="correspPlace">

@@ -181,7 +181,7 @@
       <body>
          <div type="address"><address><addrLine><hi rend="latintype"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00137"/>Herrn D<hi rend="superscript">r</hi> Arthur Schnitzler</hi></addrLine><addrLine><hi rend="latintype"><rs type="place" ref="#pmb50">Wien</rs></hi></addrLine><addrLine><hi rend="latintype"><rs ref="#pmb168815" type="place">XVIII. Sternwartestrasse 71</rs>.</hi></addrLine></address></div>
          <div type="writingSession" n="1"><opener><dateline><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00137"/><rs ref="#pmb173" type="place">Rodaun</rs><lb/><date>15 II. 20</date></dateline><salute>mein lieber Arthur</salute></opener><p>ich liege<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>eit 5 Tagen hier mit rheumati<c rendition="#langesS">s</c>cher Grippe. <rs ref="#pmb2292" type="person">Gerty</rs><space unit="chars" quantity="1"/><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00138"/>liegt anhaltend mit erhöhter
-               Temperatur u. geringen Schmerzen in der <rs ref="#pmb34024" type="place">Stallburgga<c rendition="#langesS">s</c><c rendition="#langesS">s</c>e</rs>.</p><p>Freue mich, Sie wiederzu<c rendition="#langesS">s</c>ehen,<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>obald alles be<c rendition="#langesS">s</c><c rendition="#langesS">s</c>er.</p><p>Die »<rs ref="#pmb30819" type="work">Schwe<c rendition="#langesS">s</c>tern</rs>« machten mir eine unterhaltende
+               Temperatur u. geringen Schmerzen in der <rs ref="#pmb266172" type="place">Stallburgga<c rendition="#langesS">s</c><c rendition="#langesS">s</c>e</rs>.</p><p>Freue mich, Sie wiederzu<c rendition="#langesS">s</c>ehen,<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>obald alles be<c rendition="#langesS">s</c><c rendition="#langesS">s</c>er.</p><p>Die »<rs ref="#pmb30819" type="work">Schwe<c rendition="#langesS">s</c>tern</rs>« machten mir eine unterhaltende
                Stunde.</p><closer>Ihr <signed>Hugo.</signed></closer></div>
       </body>
       <back>
@@ -210,34 +210,6 @@
                   </settlement>
                </death>
             </person>
-            <person xml:id="pmb2121">
-               <persName>
-                  <surname>Schnitzler</surname>
-                  <forename>Arthur</forename>
-               </persName>
-               <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </death>
-               <sex value="male"/>
-               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
-               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
-               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
-            </person>
             <person xml:id="pmb22728">
                <persName>
                   <forename>Frieda</forename>
@@ -262,6 +234,30 @@
                   </settlement>
                </death>
             </person>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
             <person xml:id="pmb2292">
                <persName>
                   <forename>Gertrude von</forename>
@@ -269,12 +265,6 @@
                </persName>
                <birth>
                   <date when="1880-03-16">1880-03-16</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
                   <settlement ref="pmb207076">
                      <placeName type="pref">Strauchgasse 1</placeName>
                      <location>
@@ -295,17 +285,54 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb30819">
-               <title type="main">Die Schwestern oder Casanova in Spa. Lustspiel in Versen</title>
+               <title>Die Schwestern oder Casanova in Spa. Lustspiel in Versen</title>
                <title type="werk_bibliografische-angabe">Deutsche Rundschau, Jg. 46, H. 1, Oktober 1919</title>
                <title type="werk_arbeitstitel">Eifersucht</title>
                <title type="werk_arbeitstitel">Die Wiederkehr</title>
                <title type="werk_arbeitstitel">Spion</title>
                <title type="werk_link">https://www.schnitzler-edition.net/genetisch</title>
                <title type="legacy-name-merge">Die Schwestern</title>
-               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
             </bibl>
          </listBibl>
          <listPlace>
+            <place xml:id="pmb173">
+               <placeName>Rodaun</placeName>
+               <placeName type="legacy-name-merge">Rodaun bei Wien</placeName>
+               <location type="coords">
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+            </place>
+            <place xml:id="pmb50">
+               <placeName>Wien</placeName>
+               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
+               <placeName type="alternative-name">Bécs</placeName>
+               <placeName type="alternative-name">Land Wien</placeName>
+               <placeName type="alternative-name">Vídeň</placeName>
+               <placeName type="alternative-name">Wenia</placeName>
+               <placeName type="alternative-name">Beč</placeName>
+               <placeName type="ort_fruherer-name">Vindobona</placeName>
+               <placeName type="alternative-name">Vienna</placeName>
+               <location type="coords">
+                  <geo>48,208333 16,373056</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235218">Windmühlhöhe</placeName>
+                  <geo>48,24077 16,32092</geo>
+               </location>
+            </place>
             <place xml:id="pmb168815">
                <placeName>Sternwartestraße 71</placeName>
                <location type="coords">
@@ -324,53 +351,18 @@
                   <geo>48,23099349198 16,340117830625</geo>
                </location>
             </place>
-            <place xml:id="pmb173">
-               <placeName>Rodaun</placeName>
-               <placeName type="legacy-name-merge">Rodaun bei Wien</placeName>
-               <placeName type="legacy-name-merge">Rodaun</placeName>
-               <placeName type="legacy-name-merge">Rodaun</placeName>
+            <place xml:id="pmb266172">
+               <placeName>Stallburggasse 2</placeName>
                <location type="coords">
-                  <geo>48,132793312328 16,256152195922</geo>
+                  <geo>48,207224 16,368653</geo>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb73">XXIII., Liesing</placeName>
-                  <geo>48,13333 16,3</geo>
-               </location>
-            </place>
-            <place xml:id="pmb34024">
-               <placeName>Stallburggasse</placeName>
-               <location type="coords">
+                  <placeName ref="pmb34024">Stallburggasse</placeName>
                   <geo>48,20744 16,368048</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb51">I., Innere Stadt</placeName>
                   <geo>48,20769 16,37049</geo>
-               </location>
-            </place>
-            <place xml:id="pmb50">
-               <placeName>Wien</placeName>
-               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
-               <placeName type="legacy-name-merge">Wien</placeName>
-               <placeName type="alternative-name">Bécs</placeName>
-               <placeName type="alternative-name">Land Wien</placeName>
-               <placeName type="alternative-name">Vídeň</placeName>
-               <placeName type="alternative-name">Wenia</placeName>
-               <placeName type="alternative-name">Beč</placeName>
-               <placeName type="ort_fruherer-name">Vindobona</placeName>
-               <placeName type="legacy-name-merge">Vindobona</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <placeName type="legacy-name-merge">Vienna</placeName>
-               <placeName type="alternative-name">Vienna</placeName>
-               <location type="coords">
-                  <geo>48,208333 16,373056</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb41240">Österreich</placeName>
-                  <geo>47,33333 13,33333</geo>
                </location>
             </place>
             <place xml:id="pmb40297" ana="correspPlace">

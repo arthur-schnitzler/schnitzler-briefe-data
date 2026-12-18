@@ -316,12 +316,6 @@
                         <geo>50,79646 19,12409</geo>
                      </location>
                   </settlement>
-                  <settlement ref="pmb42278">
-                     <placeName type="pref">Czenstochau</placeName>
-                     <location>
-                        <geo>50,79646 19,12409</geo>
-                     </location>
-                  </settlement>
                </birth>
                <death>
                   <date when="1947-06-16">1947-06-16</date>
@@ -514,6 +508,30 @@
                </location>
             </org>
          </listOrg>
+         <listEvent>
+            <event xml:id="pmb39553" ana="implied">
+               <eventName n="Theateraufführung">Aufführung von Faust. Der Tragödie 2. Teil am Burgtheater, 27.3.1895</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName>
+                     <location>
+                        <geo>48,210333 16,361139</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+            <event xml:id="pmb42314" ana="implied">
+               <eventName n="Theateraufführung">Achtes (letztes) Konzert von Bronisław Huberman, 29.3.1895</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb516">Musikverein</placeName>
+                     <location>
+                        <geo>48,201265597319 16,372564182283</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

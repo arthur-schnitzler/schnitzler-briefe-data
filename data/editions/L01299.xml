@@ -191,30 +191,6 @@
       </body>
       <back>
          <listPerson>
-            <person xml:id="pmb2121">
-               <persName>
-                  <surname>Schnitzler</surname>
-                  <forename>Arthur</forename>
-               </persName>
-               <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </birth>
-               <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
-               </death>
-            </person>
             <person xml:id="pmb10815">
                <persName>
                   <forename>Hermann</forename>
@@ -238,6 +214,34 @@
                      </location>
                   </settlement>
                </death>
+            </person>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+               <sex value="male"/>
+               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
+               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
+               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb2199">
                <persName>
@@ -362,31 +366,31 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb29843">
-               <title>Der grüne Kakadu. Groteske in einem Akt</title>
+               <title type="main">Der grüne Kakadu. Groteske in einem Akt</title>
                <title type="werk_bibliografische-angabe">Neue Deutsche Rundschau, Jg. 10, H. 3, März 1899, S. 282–308.</title>
                <title type="legacy-name-merge">Der grüne Kakadu</title>
                <title type="legacy-name-merge">Der grüne Kakadu</title>
-               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
+               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
             </bibl>
             <bibl xml:id="pmb29887">
-               <title>Der Apostel. Schauspiel in drei Aufzügen</title>
+               <title type="main">Der Apostel. Schauspiel in drei Aufzügen</title>
                <title type="legacy-name-merge">Der Apostel. Schauspiel in drei Aufzügen</title>
                <title type="legacy-name-merge">Der Apostel</title>
-               <author ref="pmb10815" role="hat-geschaffen">Bahr, Hermann</author>
+               <author role="hat-geschaffen" ref="pmb10815">Bahr, Hermann</author>
             </bibl>
             <bibl xml:id="pmb29983" ana="comment">
-               <title>Der Meister. Komödie in drei Akten</title>
+               <title type="main">Der Meister. Komödie in drei Akten</title>
                <title type="legacy-name-merge">Der Meister. Komödie in drei Akten</title>
                <title type="legacy-name-merge">Der Meister</title>
                <title type="legacy-name-merge">Der Meister</title>
-               <author ref="pmb10815" role="hat-geschaffen">Bahr, Hermann</author>
+               <author role="hat-geschaffen" ref="pmb10815">Bahr, Hermann</author>
             </bibl>
             <bibl xml:id="pmb58367" ana="implied">
-               <title>Au Perroquet Vert</title>
+               <title type="main">Au Perroquet Vert</title>
                <title type="namensvariante">Der grüne Kakadu</title>
-               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
-               <author ref="pmb2199" role="hat-ubersetzt">Epstein, Stephan</author>
-               <author ref="pmb2206" role="hat-ubersetzt">Lutz, Émile</author>
+               <author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author>
+               <author role="hat-ubersetzt" ref="pmb2199">Epstein, Stephan</author>
+               <author role="hat-ubersetzt" ref="pmb2206">Lutz, Émile</author>
             </bibl>
          </listBibl>
          <listPlace>
@@ -394,6 +398,10 @@
                <placeName>78, rue de l’Assomption</placeName>
                <location type="coords">
                   <geo>48,85526 2,267784</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb450">rue de l’Assomption</placeName>
+                  <geo>48,85359 2,27318</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb47026">16. arrondissement [Paris]</placeName>

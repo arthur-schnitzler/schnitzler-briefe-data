@@ -120,7 +120,7 @@
             <correspAction type="sent">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date when="1910-11-10" n="01">10. 11. 1910</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="internal">Sternwartestraße 71</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
@@ -141,6 +141,7 @@
          <change who="GHS" when="2020-05-18">Durchsicht</change>
          <change who="MAM" when="2020-07-16">Index check</change>
          <change when="2020-07-17" who="MAM">Durchsicht</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -149,7 +150,7 @@
    </facsimile>
    <text>
       <body>
-         <div type="writingSession" n="1"><opener><seg type="letterhead"><seg rend="left"><pb facs="Hs-30885,141_001"/><hi rend="pre-print">Dr. Arthur Schnitzler</hi></seg><seg rend="right"><date>10. 11. 1910</date></seg></seg><seg type="letterhead"><hi rend="pre-print"><rs type="place" ref="#pmb168815">Wien XVIII. Sternwartestrasse 71</rs></hi></seg><salute>mein lieber Hugo,</salute></opener><p>Ihre guten Worte hätten auch<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chlimmeres wieder gut machen können! Nun aber hätt ich
+         <div type="writingSession" n="1"><opener><seg type="letterhead"><seg rend="left"><pb facs="Hs-30885,141_001"/><hi rend="pre-print">Dr. Arthur Schnitzler</hi></seg><seg rend="right"><date>10. 11. 1910</date></seg></seg><seg type="letterhead"><hi rend="pre-print"><rs type="place" ref="#pmb168815">Wien XVIII. Sternwartestrasse 71</rs></hi></seg><salute>mein lieber Hugo,</salute></opener><p>Ihre guten <rs type="letter" ref="#L01978" subtype="implied">Worte</rs> hätten auch<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>chlimmeres wieder gut machen können! Nun aber hätt ich
                ein rechtes Bedürfnis Ihnen wieder die Hand zu drücken und mit Ihnen zu reden.
                Wolltet Ihr nicht einmal ganz gemütlich – vorläufig <pb facs="Hs-30885,141_002"/><anchor type="commentary" xml:id="K_L01979-1"/>ohne
                <rs type="work" subtype="implied" ref="#pmb30341">Vorle<c rendition="#langesS">s</c>ung</rs><note type="commentary" corresp="K_L01979-1">Diese fand erst am
@@ -246,12 +247,6 @@
                </persName>
                <birth>
                   <date when="1880-03-16">1880-03-16</date>
-                  <settlement ref="pmb50">
-                     <placeName type="pref">Wien</placeName>
-                     <location>
-                        <geo>48,208333 16,373056</geo>
-                     </location>
-                  </settlement>
                   <settlement ref="pmb207076">
                      <placeName type="pref">Strauchgasse 1</placeName>
                      <location>
@@ -344,7 +339,7 @@
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb44649.html</idno>
                </location>
                <location type="located_in_place">
-                  <placeName ref="pmb48198">Redoutensäle</placeName>
+                  <placeName ref="pmb48198">Redoutensäle [Hofburg]</placeName>
                   <geo>48,206783 16,366551</geo>
                   <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/48198/</idno>
                   <idno type="URL" subtype="geschichtewiki">https://www.geschichtewiki.wien.gv.at/Redoutensäle</idno>
@@ -381,6 +376,9 @@
                   <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q109377820</idno>
                   <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb14.html</idno>
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb14.html</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14147</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832|https://ibsenstage.hf.uio.no/pages/venue/14147</idno>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb185621">Burgtheater [Altes Burgtheater]</placeName>
@@ -390,6 +388,7 @@
                   <idno type="URL" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb185621.html</idno>
                   <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb185621.html</idno>
                   <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb185621.html</idno>
+                  <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/20773</idno>
                </location>
             </org>
          </listOrg>

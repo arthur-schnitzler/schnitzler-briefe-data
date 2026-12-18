@@ -137,13 +137,13 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1913-02-21" n="01">[21. 2. 1913]</date>
-               <placeName ref="#pmb173">Rodaun</placeName>
+               <placeName ref="#pmb40297" evidence="internal">Hofmannsthal-Schlössl</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1913-02-22" notAfter="1913-02-26">[22. 2. 1913
                   – 26. 2. 1913?]</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
             <correspContext>
                <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
@@ -159,6 +159,7 @@
          <change who="GHS" when="2020-05-05">Durchsicht</change>
          <change who="MAM" when="2020-08-26">Index check</change>
          <change when="2020-08-27" who="MAM">Durchsicht</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -169,7 +170,7 @@
       <body>
          <div type="writingSession" n="1"><opener><dateline rend="right"><pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00089"/><rs ref="#pmb173" type="place">Rodaun</rs><space unit="chars" quantity="1"/><date>Freitg</date></dateline><salute>mein lieber Arthur</salute></opener><p>ganz gewi<c rendition="#langesS">s</c>s werde ich <date>Montag</date> um <time>¾ 6</time> bei Ihnen<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ein – weil
                es mir eine der größten und rein<c rendition="#langesS">s</c>ten Freuden i<c rendition="#langesS">s</c>t, eine neue Ihrer <rs type="work" ref="#pmb32133" subtype="implied">Arbeiten</rs> von Ihrer eigenen Stimme zuer<c rendition="#langesS">s</c>t zu
-               hören – und weil ich überhaupt be<c rendition="#langesS">s</c>tändig <pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00090"/>traurig darüber bin, da<c rendition="#langesS">s</c>s ich Sie<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>o wenig<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ehe, da<c rendition="#langesS">s</c>s in die<c rendition="#langesS">s</c>em Einander-<c rendition="#langesS">s</c>ehen gar keine Improvi<c rendition="#langesS">s</c>ation möglich i<c rendition="#langesS">s</c>t, gar
+               <rs type="event" subtype="implied" ref="#pmb47695">hören</rs> – und weil ich überhaupt be<c rendition="#langesS">s</c>tändig <pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00090"/>traurig darüber bin, da<c rendition="#langesS">s</c>s ich Sie<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>o wenig<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ehe, da<c rendition="#langesS">s</c>s in die<c rendition="#langesS">s</c>em Einander-<c rendition="#langesS">s</c>ehen gar keine Improvi<c rendition="#langesS">s</c>ation möglich i<c rendition="#langesS">s</c>t, gar
                keine Begegnung, kein Miteinander-ausgehen,<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ondern allmählich nur die<c rendition="#langesS">s</c>e einzige Form
                des Nachtmahls, fa<c rendition="#langesS">s</c>t ein wenig starr,<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>ich herausgebildet hat, was vielleicht –
                bedenkt man wie kurz das Leben und wie uner<c rendition="#langesS">s</c>chöpflich das Individuum i<c rendition="#langesS">s</c>t – nicht<space unit="chars" quantity="1"/><c rendition="#langesS">s</c>o
@@ -276,7 +277,38 @@
                   <geo>48,23099349198 16,340117830625</geo>
                </location>
             </place>
+            <place xml:id="pmb40297" ana="correspPlace">
+               <placeName>Hofmannsthal-Schlössl</placeName>
+               <location type="coords">
+                  <geo>48,133611 16,255556</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40103">Ketzergasse</placeName>
+                  <geo>48,133896 16,272342</geo>
+               </location>
+            </place>
          </listPlace>
+         <listEvent>
+            <event xml:id="pmb47695" ana="implied">
+               <eventName n="Private Lesung">Private Lesung Frau Beate und ihr Sohn, 24.2.1913</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb168815">Sternwartestraße 71</placeName>
+                     <location>
+                        <geo>48,23188 16,33716</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
       </back>
    </text>
 </TEI>

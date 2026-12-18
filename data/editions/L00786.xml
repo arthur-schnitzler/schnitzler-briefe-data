@@ -202,7 +202,7 @@
                   <forename>Arthur</forename>
                </persName>
                <birth>
-                  <date when="1862-05-15">15. 5. 1862</date>
+                  <date when="1862-05-15">15. 5. 1862</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -211,7 +211,7 @@
                   </settlement>
                </birth>
                <death>
-                  <date when="1931-10-21">21. 10. 1931</date>
+                  <date when="1931-10-21">21. 10. 1931</date>
                   <settlement ref="pmb50">
                      <placeName type="pref">Wien</placeName>
                      <location>
@@ -219,6 +219,10 @@
                      </location>
                   </settlement>
                </death>
+               <sex value="male"/>
+               <occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation>
+               <occupation ref="pmb97">Mediziner/Medizinerin</occupation>
+               <idno type="gnd">https://d-nb.info/gnd/118609807/</idno>
             </person>
             <person xml:id="pmb3130">
                <persName>
@@ -271,21 +275,11 @@
          </listPerson>
          <listBibl>
             <bibl xml:id="pmb33724">
-               <title>Neigung</title>
-               <author ref="pmb2416" role="hat-geschaffen">David, Jakob Julius</author>
+               <title type="main">Neigung. Schauspiel in vier Aufzügen</title>
+               <author role="hat-geschaffen" ref="pmb2416">David, Jakob Julius</author>
             </bibl>
          </listBibl>
          <listPlace>
-            <place xml:id="pmb819">
-               <placeName>Café Pucher</placeName>
-               <location type="coords">
-                  <geo>48,208786 16,36743</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb51">I., Innere Stadt</placeName>
-                  <geo>48,20769 16,37049</geo>
-               </location>
-            </place>
             <place xml:id="pmb630728">
                <placeName>Am Hof 13</placeName>
                <location type="coords">
@@ -294,6 +288,16 @@
                <location type="located_in_place">
                   <placeName ref="pmb498">Am Hof</placeName>
                   <geo>48,211066123516 16,367766555855</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb51">I., Innere Stadt</placeName>
+                  <geo>48,20769 16,37049</geo>
+               </location>
+            </place>
+            <place xml:id="pmb819">
+               <placeName>Café Pucher</placeName>
+               <location type="coords">
+                  <geo>48,208786 16,36743</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb51">I., Innere Stadt</placeName>
@@ -314,20 +318,6 @@
                   <geo>48,2136 16,3614</geo>
                </location>
             </place>
-            <place xml:id="pmb192623" ana="correspPlace">
-               <placeName>Salesianergasse 12</placeName>
-               <location type="coords">
-                  <geo>48,198484 16,380905</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb76">Salesianergasse</placeName>
-                  <geo>48,199226239476 16,380633449365</geo>
-               </location>
-               <location type="located_in_place">
-                  <placeName ref="pmb53">III., Landstraße</placeName>
-                  <geo>48,19811 16,39482</geo>
-               </location>
-            </place>
             <place xml:id="pmb168934" ana="correspPlace">
                <placeName>Frankgasse 1</placeName>
                <location type="coords">
@@ -340,6 +330,20 @@
                <location type="located_in_place">
                   <placeName ref="pmb397">Frankgasse</placeName>
                   <geo>48,215516628628 16,356475515829</geo>
+               </location>
+            </place>
+            <place xml:id="pmb192623" ana="correspPlace">
+               <placeName>Salesianergasse 12</placeName>
+               <location type="coords">
+                  <geo>48,198484 16,380905</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb76">Salesianergasse</placeName>
+                  <geo>48,199226239476 16,380633449365</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb53">III., Landstraße</placeName>
+                  <geo>48,19811 16,39482</geo>
                </location>
             </place>
          </listPlace>
